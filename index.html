@@ -162,8 +162,7 @@ section{padding:100px 0}
 .sec-head h2 em{font-style:italic;color:var(--terra)}
 .sec-head p.lead{max-width:44ch;color:#57685c;font-size:15.5px}
 /* reveal */
-[data-reveal]{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
-[data-reveal].in{opacity:1;transform:none}
+[data-reveal]{opacity:1;transform:none}
 /* ============ CATEGORIES ============ */
 #categories{background:var(--cream)}
 .cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -815,7 +814,7 @@ footer{background:var(--deep);color:var(--cream);padding:80px 0 0}
       <p class="lead">Four stages, honest sourcing, zero middlemen. Every product listed here is stocked,checked and packed by the same small Haryana team.</p>
     </div>
     <div class="craft-line">
-      <div class="stage" data-reveal><div class="st-img"><span class="st-day">Step 1 · Sourcing</span><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/71E652778-BACF-4666-94B3-0E145F9C74A666339.png" alt="Wedging and throwing clay" loading="lazy"></div>
+      <div class="stage" data-reveal><div class="st-img"><span class="st-day">Step 1 · Sourcing</span><img src="img/p9.jpg" alt="Wedging and throwing clay" loading="lazy"></div>
         <div class="st-txt"><div class="st-num">01</div><h3>Sourcing &amp; selection</h3><p>Every plant and pot is picked with our own team — healthy roots, correct variety, honest sizing. Nothing grey-market, nothing stressed. What we list is what we would plant at home.</p></div></div>
       <div class="stage" data-reveal><div class="st-img"><span class="st-day">Step 2 · Quality check</span><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/41E652778-BACF-4666-94B3-0E145F9C74A62200.png" alt="Bone-dry greenware stacked for bisque firing" loading="lazy"></div>
         <div class="st-txt"><div class="st-num">02</div><h3>Checking &amp; grade sorting</h3><p>Every item is inspected by hand — pots checked for cracks, plants checked for pests and root health. Weak stock never makes it to the listing.</p></div></div>
@@ -871,7 +870,7 @@ footer{background:var(--deep);color:var(--cream);padding:80px 0 0}
         <h4>Repotting without the drama: a 20-minute Sunday ritual</h4>
         <p>One tarp, two pots, zero casualties. The exact sequence our glasshouse team uses every post-monsoon.</p>
         <a href="#journal">Read the entry →</a></div></article>
-      <article class="j-card" data-reveal style="--d:.24s"><div class="j-img"><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/31E652778-BACF-4666-94B3-0E145F9C74A66534.png" alt="Glazed pot close-up" loading="lazy"></div>
+      <article class="j-card" data-reveal style="--d:.24s"><div class="j-img"><img src="img/p14.jpg" alt="Glazed pot close-up" loading="lazy"></div>
         <div class="j-body"><div class="j-meta"><span>Kiln log</span><span>Jun 30, 2026 · 5 min</span></div>
         <h4>Restock notes: what sold out, what we added this month</h4>
         <p>Money plants twice, snake plants thrice, and the grow bag bundle everyone asked for. Full restock log inside.</p>
@@ -1205,6 +1204,21 @@ function toast(msg){const t=document.createElement('div');t.className='toast';t.
   }catch(err){wrap.style.display='none';$('#potFallback').style.display='grid';}
 })();
 })();
+</script>
+
+<script>
+/* SAFETY: make everything visible & counters filled even if any JS fails */
+window.addEventListener('DOMContentLoaded',function(){
+  setTimeout(function(){
+    document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('in');e.style.opacity=1;e.style.transform='none';});
+    document.querySelectorAll('[data-count]').forEach(function(e){
+      var t=e.getAttribute('data-count'),suf=e.getAttribute('data-suffix')||'';
+      if(e.textContent.trim()==='0'||e.textContent.trim()===''){e.textContent=(+t).toLocaleString('en-IN')+suf;}
+    });
+    document.querySelectorAll('.rb i u').forEach(function(u){u.style.width=u.getAttribute('data-w');});
+    var pl=document.getElementById('preloader'); if(pl){pl.classList.add('done');pl.style.opacity=0;pl.style.visibility='hidden';}
+  },1200);
+});
 </script>
 </body>
 </html>
