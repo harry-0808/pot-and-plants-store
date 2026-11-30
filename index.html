@@ -982,7 +982,7 @@ $('#searchForm').onsubmit=e=>{e.preventDefault();const q=$('#searchInput').value
   $('#shop').scrollIntoView({behavior:'smooth'});toast('🔎 Showing results for “'+(q||'everything')+'”');};
 /* ---------- data ---------- */
 const IMG={monstera:'01E652778-BACF-4666-94B3-0E145F9C74A62870',pothos:'21E652778-BACF-4666-94B3-0E145F9C74A61664',snake:'01E652778-BACF-4666-94B3-0E145F9C74A66321',peace:'81E652778-BACF-4666-94B3-0E145F9C74A67426',fig:'01E652778-BACF-4666-94B3-0E145F9C74A63317',tulsi:'31E652778-BACF-4666-94B3-0E145F9C74A65342',mari:'21E652778-BACF-4666-94B3-0E145F9C74A61450',rose:'21E652778-BACF-4666-94B3-0E145F9C74A64418',lemon:'21E652778-BACF-4666-94B3-0E145F9C74A64561',bonsai:'01E652778-BACF-4666-94B3-0E145F9C74A62482',succ:'41E652778-BACF-4666-94B3-0E145F9C74A66389',mint:'11E652778-BACF-4666-94B3-0E145F9C74A61569',albo:'81E652778-BACF-4666-94B3-0E145F9C74A61917',terra:'51E652778-BACF-4666-94B3-0E145F9C74A65540',glazed:'51E652778-BACF-4666-94B3-0E145F9C74A62428',herbs:'31E652778-BACF-4666-94B3-0E145F9C74A68700',rosePink:'31E652778-BACF-4666-94B3-0E145F9C74A66680',fruit:'51E652778-BACF-4666-94B3-0E145F9C74A68091',succGrid:'21E652778-BACF-4666-94B3-0E145F9C74A68987',bonsaiS:'21E652778-BACF-4666-94B3-0E145F9C74A69196',pots:'21E652778-BACF-4666-94B3-0E145F9C74A65896',water:'51E652778-BACF-4666-94B3-0E145F9C74A65485'};
-const u=id=>`https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/${id}.png`;
+const u=id=>id&&id.startsWith('p')&&id.length<=4?`img/${id}.jpg`:`https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/${id}.png`;
 const CATS=[
  {id:'indoor',n:'Indoor Plants',img:IMG.monstera,c:'120+ varieties',subs:['Air-purifying','Low-light','Pet-friendly','Flowering']},
  {id:'vastu',n:'Vastu & Auspicious',img:IMG.pothos,c:'Prosperity picks',subs:['Money plant','Tulsi','Lucky bamboo','Jade']},
@@ -1019,7 +1019,7 @@ function renderProducts(){
   const list=PRODUCTS.filter(p=>(state.filter==='all'||p.cat===state.filter)&&(!state.query||p.n.toLowerCase().includes(state.query)||p.cl.toLowerCase().includes(state.query)));
   $('#pGrid').innerHTML=list.length?list.map((p,i)=>`
    <article class="p-card tilt" data-reveal style="--d:${(i%4)*0.07}s">
-     <div class="p-media"><img src="${p.img?u(p.img):''}" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,var(--mint),var(--sage))'" alt="${p.n}" loading="lazy">
+     <div class="p-media"><img src="img/p${p.id}.jpg" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,var(--mint),var(--sage))'" alt="${p.n}" loading="lazy">
        ${p.b?`<span class="badge ${p.bt}">${p.b}</span>`:''}
        <button class="heart" data-wish aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.7-9.4-9A5.4 5.4 0 0 1 12 6.6 5.4 5.4 0 0 1 21.4 11c-1.9 4.3-9.4 9-9.4 9Z"/></svg></button>
        <div class="quick" style="display:grid;grid-template-columns:1fr auto;gap:6px">
