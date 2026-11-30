@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POT & PLANTS · India's Studio Nursery — Hand-thrown Pots &amp; Living Plants</title>
+<meta name="description" content="India's garden store: Live plants, pots, soil, tools & plant care from an MSME-registered Haryana nursery. Money plant, Tulsi, Snake plant, succulents, bonsai & more. PAN-India shipping with COD & UPI. Also on Amazon, Flipkart & Meesho.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --deep:#0c1f16; --ink:#153024; --forest:#1d4230; --sage:#7ea88d; --mint:#dcead9;
+  --cream:#f6f1e6; --paper:#fdfbf5; --line:#e6ddc9; --terra:#c4673f; --terra-d:#a5502c;
+  --marigold:#e59a2f; --gold:#b98a2f; --rose:#b8434e;
+  --serif:'Fraunces',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  --sh-s:0 2px 10px rgba(19,42,32,.06); --sh-m:0 14px 40px rgba(19,42,32,.12); --sh-l:0 30px 80px rgba(12,31,22,.25);
+  --r-s:12px; --r-m:18px; --r-l:26px;
+  --ease:cubic-bezier(.22,.9,.28,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+::selection{background:var(--marigold);color:var(--deep)}
+.wrap{width:min(1240px,92%);margin:0 auto}
+.serif{font-family:var(--serif)}
+/* grain */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2000;opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* ============ PRELOADER ============ */
+#preloader{position:fixed;inset:0;background:var(--deep);z-index:5000;display:grid;place-items:center;transition:opacity .7s var(--ease),visibility .7s}
+#preloader.done{opacity:0;visibility:hidden}
+.pl-inner{text-align:center;color:var(--cream)}
+.pl-leaf{width:64px;height:64px;margin:0 auto 18px;animation:plGrow 1.6s var(--ease) infinite}
+@keyframes plGrow{0%{transform:scale(.6) rotate(-12deg);opacity:.4}50%{transform:scale(1) rotate(6deg);opacity:1}100%{transform:scale(.6) rotate(-12deg);opacity:.4}}
+.pl-inner h3{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:.04em}
+.pl-inner p{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--sage);margin-top:6px}
+.pl-bar{width:180px;height:2px;background:rgba(246,241,230,.15);margin:22px auto 0;overflow:hidden;border-radius:2px}
+.pl-bar i{display:block;height:100%;width:40%;background:var(--marigold);animation:plSlide 1.1s linear infinite}
+@keyframes plSlide{from{transform:translateX(-100%)}to{transform:translateX(350%)}}
+/* ============ ANNOUNCE ============ */
+.announce{background:var(--deep);color:var(--cream);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:9px 16px;position:relative;height:36px;overflow:hidden}
+.announce span{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:translateY(10px);transition:.6s var(--ease)}
+.announce span.on{opacity:1;transform:none}
+.announce b{color:var(--marigold)}
+/* ============ HEADER ============ */
+header{position:sticky;top:0;z-index:900;background:rgba(246,241,230,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.35s var(--ease)}
+header.scrolled{border-color:var(--line);box-shadow:var(--sh-s)}
+.nav{display:flex;align-items:center;gap:26px;height:74px;transition:height .35s var(--ease)}
+header.scrolled .nav{height:62px}
+.logo{font-family:var(--serif);font-size:24px;font-weight:700;letter-spacing:.01em;display:flex;align-items:center;gap:9px}
+.logo em{font-style:normal;color:var(--terra)}
+.logo .lg-leaf{width:26px;height:26px;transition:transform .6s var(--ease)}
+.logo:hover .lg-leaf{transform:rotate(-24deg) scale(1.1)}
+.nav-links{display:flex;gap:4px;margin-left:12px}
+.nav-links a,.nav-links button{padding:9px 14px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--ink);transition:.25s}
+.nav-links a:hover,.nav-links button:hover{background:var(--mint);color:var(--forest)}
+.nav-cta{margin-left:auto;display:flex;align-items:center;gap:8px}
+.icon-btn{position:relative;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;transition:.25s;border:1px solid transparent}
+.icon-btn:hover{background:var(--mint);border-color:var(--line)}
+.icon-btn svg{width:20px;height:20px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pip{position:absolute;top:2px;right:0;min-width:18px;height:18px;padding:0 4px;border-radius:999px;background:var(--terra);color:#fff;font-size:10.5px;font-weight:800;display:grid;place-items:center;transform:scale(0);transition:.3s var(--ease)}
+.pip.show{transform:scale(1)}
+.pip.bump{animation:bump .45s var(--ease)}
+@keyframes bump{40%{transform:scale(1.35)}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:14.5px;letter-spacing:.02em;transition:.3s var(--ease);position:relative;overflow:hidden}
+.btn svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:.3s}
+.btn-dark{background:var(--deep);color:var(--cream)}
+.btn-dark:hover{background:var(--forest);transform:translateY(-2px);box-shadow:var(--sh-m)}
+.btn-terra{background:var(--terra);color:#fff}
+.btn-terra:hover{background:var(--terra-d);transform:translateY(-2px);box-shadow:0 14px 34px rgba(196,103,63,.35)}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream);transform:translateY(-2px)}
+.btn-light{background:var(--cream);color:var(--deep)}
+.btn-light:hover{transform:translateY(-2px);box-shadow:var(--sh-l)}
+.btn:hover svg{transform:translateX(4px)}
+.burger{display:none}
+/* mega menu */
+.mega{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:var(--sh-m);opacity:0;visibility:hidden;transform:translateY(14px);transition:.35s var(--ease)}
+.mega.open{opacity:1;visibility:visible;transform:none}
+.mega-grid{display:grid;grid-template-columns:1fr 1fr 1fr .9fr;gap:34px;padding:38px 0 44px}
+.mega h5{font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--terra);margin-bottom:14px}
+.mega ul{list-style:none;display:grid;gap:9px}
+.mega ul a{font-size:14.5px;font-weight:600;color:var(--ink);opacity:.85;display:inline-flex;align-items:center;gap:7px;transition:.2s}
+.mega ul a::before{content:"";width:0;height:1.5px;background:var(--terra);transition:.25s}
+.mega ul a:hover{opacity:1;color:var(--terra);transform:translateX(4px)}
+.mega ul a:hover::before{width:12px}
+.mega-promo{border-radius:var(--r-m);overflow:hidden;position:relative;min-height:220px;display:flex;align-items:flex-end;color:#fff}
+.mega-promo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.mega-promo:hover img{transform:scale(1.07)}
+.mega-promo div{position:relative;padding:18px;background:linear-gradient(transparent,rgba(12,31,22,.85));width:100%}
+.mega-promo strong{font-family:var(--serif);font-size:19px;display:block}
+.mega-promo span{font-size:12.5px;opacity:.9}
+/* search overlay */
+#searchOv{position:fixed;inset:0;z-index:1200;background:rgba(12,31,22,.55);backdrop-filter:blur(6px);display:grid;place-items:start center;padding-top:16vh;opacity:0;visibility:hidden;transition:.35s}
+#searchOv.open{opacity:1;visibility:visible}
+.search-box{width:min(620px,90%);background:var(--paper);border-radius:var(--r-m);padding:10px;display:flex;gap:8px;box-shadow:var(--sh-l);transform:translateY(20px);transition:.4s var(--ease)}
+#searchOv.open .search-box{transform:none}
+.search-box input{flex:1;border:none;outline:none;background:none;font:600 17px var(--sans);padding:12px 14px;color:var(--ink)}
+/* ============ HERO ============ */
+#hero{position:relative;min-height:92vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;isolation:isolate}
+.hero-media{position:absolute;inset:0;z-index:-2;background:var(--deep)}
+.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kb{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:kbCycle 27s infinite}
+.kb:nth-child(2){animation-delay:9s}.kb:nth-child(3){animation-delay:18s}
+@keyframes kbCycle{0%{opacity:0;transform:scale(1.02)}6%{opacity:1}33%{opacity:1;transform:scale(1.14)}42%{opacity:0;transform:scale(1.2)}100%{opacity:0}}
+.kb:nth-child(1){animation-name:kbCycle0}
+@keyframes kbCycle0{0%{opacity:1;transform:scale(1.02)}33%{opacity:1;transform:scale(1.14)}42%{opacity:0;transform:scale(1.2)}94%{opacity:0}100%{opacity:1;transform:scale(1.02)}}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(9,24,17,.92) 8%,rgba(9,24,17,.62) 46%,rgba(9,24,17,.28) 75%,rgba(9,24,17,.45)),radial-gradient(60% 80% at 80% 20%,rgba(229,154,47,.16),transparent 60%)}
+#leafCanvas{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.75}
+.hero-in{position:relative;z-index:2;padding:90px 0 110px;width:min(1240px,92%);margin:0 auto}
+.hero-kick{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--marigold);border:1px solid rgba(229,154,47,.4);padding:8px 16px;border-radius:999px;background:rgba(12,31,22,.35);backdrop-filter:blur(4px)}
+.hero-kick i{width:7px;height:7px;border-radius:50%;background:var(--marigold);animation:blink 1.8s infinite}
+@keyframes blink{50%{opacity:.25}}
+#hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(44px,7.2vw,92px);line-height:1.02;letter-spacing:-.015em;margin:26px 0 22px;max-width:12ch}
+#hero h1 .ln{display:block;overflow:hidden}
+#hero h1 .ln i{display:block;font-style:normal;transform:translateY(110%);animation:lineUp 1s var(--ease) forwards}
+#hero h1 .ln:nth-child(2) i{animation-delay:.14s}
+#hero h1 .ln:nth-child(3) i{animation-delay:.28s}
+@keyframes lineUp{to{transform:none}}
+#hero h1 em{font-style:italic;color:var(--marigold)}
+.hero-sub{max-width:52ch;font-size:17px;color:rgba(246,241,230,.85);margin-bottom:34px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:44px;flex-wrap:wrap;margin-top:64px;padding-top:30px;border-top:1px solid rgba(246,241,230,.18)}
+.hstat b{font-family:var(--serif);font-size:34px;font-weight:600;color:var(--cream);display:block;line-height:1}
+.hstat span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--sage)}
+.hero-card{position:absolute;right:5%;bottom:12%;z-index:3;background:rgba(253,251,245,.12);border:1px solid rgba(253,251,245,.25);backdrop-filter:blur(12px);border-radius:var(--r-m);padding:16px 20px;display:flex;gap:14px;align-items:center;animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{50%{transform:translateY(-12px)}}
+.hero-card .stars{color:var(--marigold);font-size:15px;letter-spacing:2px}
+.hero-card b{font-size:14.5px;display:block}
+.hero-card span{font-size:12.5px;color:rgba(246,241,230,.75)}
+.scroll-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:3;color:rgba(246,241,230,.7);font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;display:grid;justify-items:center;gap:8px}
+.scroll-cue i{width:1px;height:44px;background:linear-gradient(rgba(246,241,230,.7),transparent);display:block;animation:cue 1.8s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* ============ MARQUEE ============ */
+.marquee{background:var(--marigold);color:var(--deep);overflow:hidden;padding:14px 0;border-block:1px solid rgba(12,31,22,.15)}
+.mq-track{display:flex;gap:0;width:max-content;animation:mq 34s linear infinite}
+.marquee:hover .mq-track{animation-play-state:paused}
+.mq-track span{font-family:var(--serif);font-style:italic;font-size:17px;padding:0 22px;white-space:nowrap}
+.mq-track span b{font-style:normal;color:var(--terra-d)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* ============ TRUST ============ */
+.trust{background:var(--paper);border-bottom:1px solid var(--line)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.trust-item{padding:30px 26px;display:flex;gap:16px;align-items:flex-start;border-left:1px solid var(--line)}
+.trust-item:first-child{border-left:none}
+.trust-item .ti{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:var(--mint);display:grid;place-items:center;color:var(--forest)}
+.trust-item .ti svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.trust-item b{font-size:15px;display:block;margin-bottom:3px}
+.trust-item p{font-size:13px;color:#5c6b60}
+/* ============ SECTION HEADS ============ */
+section{padding:100px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:48px;flex-wrap:wrap}
+.kick{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--terra);font-weight:700;display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.kick::before{content:"";width:34px;height:1.5px;background:var(--terra)}
+.sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(32px,4.4vw,54px);line-height:1.06;letter-spacing:-.01em;max-width:20ch}
+.sec-head h2 em{font-style:italic;color:var(--terra)}
+.sec-head p.lead{max-width:44ch;color:#57685c;font-size:15.5px}
+/* reveal */
+[data-reveal]{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+[data-reveal].in{opacity:1;transform:none}
+/* ============ CATEGORIES ============ */
+#categories{background:var(--cream)}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cat-card{position:relative;border-radius:var(--r-l);overflow:hidden;aspect-ratio:4/3.1;color:#fff;isolation:isolate;display:flex;align-items:flex-end;transition:transform .5s var(--ease),box-shadow .5s}
+.cat-card:hover{transform:translateY(-8px);box-shadow:var(--sh-l)}
+.cat-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;transition:transform 1.4s var(--ease)}
+.cat-card:hover img{transform:scale(1.09)}
+.cat-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 34%,rgba(9,24,17,.88));transition:.4s}
+.cat-body{padding:22px 24px;width:100%}
+.cat-body .cnt{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--marigold);font-weight:700}
+.cat-body h3{font-family:var(--serif);font-size:26px;font-weight:600;margin:4px 0 10px}
+.cat-subs{display:flex;flex-wrap:wrap;gap:7px;max-height:0;opacity:0;overflow:hidden;transition:.5s var(--ease)}
+.cat-card:hover .cat-subs{max-height:120px;opacity:1}
+.cat-subs button{font-size:11.5px;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(253,251,245,.16);border:1px solid rgba(253,251,245,.35);backdrop-filter:blur(4px);transition:.25s;color:#fff}
+.cat-subs button:hover{background:var(--marigold);color:var(--deep);border-color:var(--marigold)}
+/* ============ SHOP ============ */
+#shop{background:var(--paper);border-block:1px solid var(--line)}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:34px}
+.chip{padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);font-size:13.5px;font-weight:700;color:#4d5c51;background:var(--cream);transition:.25s}
+.chip:hover{border-color:var(--sage);transform:translateY(-2px)}
+.chip.on{background:var(--deep);color:var(--cream);border-color:var(--deep)}
+.p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.p-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;position:relative;transition:transform .45s var(--ease),box-shadow .45s;transform-style:preserve-3d;will-change:transform}
+.p-card:hover{box-shadow:var(--sh-m)}
+.p-media{position:relative;aspect-ratio:1/1.06;overflow:hidden;background:var(--mint)}
+.p-media img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.p-card:hover .p-media img{transform:scale(1.08)}
+.badge{position:absolute;top:12px;left:12px;background:var(--deep);color:var(--cream);font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.badge.hot{background:var(--terra)}.badge.rare{background:var(--gold)}.badge.vastu{background:var(--marigold);color:var(--deep)}
+.heart{position:absolute;top:10px;right:10px;width:38px;height:38px;border-radius:50%;background:rgba(253,251,245,.92);display:grid;place-items:center;transition:.25s;box-shadow:var(--sh-s)}
+.heart svg{width:18px;height:18px;stroke:var(--ink);fill:none;stroke-width:1.9;transition:.25s}
+.heart.on svg{fill:var(--rose);stroke:var(--rose);animation:beat .5s var(--ease)}
+@keyframes beat{40%{transform:scale(1.35)}}
+.quick{position:absolute;left:12px;right:12px;bottom:12px;transform:translateY(140%);transition:.4s var(--ease)}
+.p-card:hover .quick{transform:none}
+.quick button{width:100%;background:var(--deep);color:var(--cream);font-weight:700;font-size:13.5px;padding:12px;border-radius:var(--r-s);transition:.25s;display:flex;justify-content:center;gap:8px;align-items:center}
+.quick button:hover{background:var(--terra)}
+.p-info{padding:16px 16px 18px}
+.p-cat{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);font-weight:800}
+.p-info h4{font-family:var(--serif);font-size:18.5px;font-weight:600;margin:5px 0 6px;line-height:1.25}
+.p-rate{display:flex;align-items:center;gap:7px;font-size:12.5px;color:#5c6b60;margin-bottom:10px}
+.p-rate .st{color:var(--marigold);letter-spacing:1px;font-size:12px}
+.p-price{display:flex;align-items:baseline;gap:9px}
+.p-price b{font-size:18px;font-weight:800}
+.p-price s{font-size:13px;color:#93a096}
+.p-price .off{font-size:11.5px;font-weight:800;color:var(--forest);background:var(--mint);padding:3px 8px;border-radius:6px}
+/* fly dot */
+.fly{position:fixed;width:14px;height:14px;border-radius:50%;background:var(--terra);z-index:3000;pointer-events:none;box-shadow:0 0 0 5px rgba(196,103,63,.25)}
+/* ============ 3D STUDIO ============ */
+#studio3d{background:var(--deep);color:var(--cream);position:relative;overflow:hidden}
+#studio3d::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 75% 40%,rgba(229,154,47,.14),transparent 65%),radial-gradient(40% 50% at 15% 80%,rgba(126,168,141,.12),transparent 60%)}
+.s3-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative}
+#potCanvas{width:100%;height:520px;border-radius:var(--r-l);background:radial-gradient(60% 60% at 50% 45%,rgba(246,241,230,.07),transparent 70%);cursor:grab;touch-action:none}
+#potCanvas:active{cursor:grabbing}
+#potFallback{display:none;place-items:center;height:520px}
+#potFallback img{max-height:460px;border-radius:var(--r-l)}
+.s3-side .kick{color:var(--marigold)}
+.s3-side .kick::before{background:var(--marigold)}
+.s3-side h2{font-family:var(--serif);font-size:clamp(30px,3.6vw,46px);font-weight:600;line-height:1.08;margin-bottom:18px}
+.s3-side h2 em{color:var(--marigold);font-style:italic}
+.s3-side p{color:rgba(246,241,230,.78);font-size:15.5px;margin-bottom:26px;max-width:46ch}
+.glaze-row{display:flex;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.glz{width:44px;height:44px;border-radius:50%;border:2px solid transparent;outline:2px solid transparent;outline-offset:3px;transition:.3s var(--ease);position:relative}
+.glz:hover{transform:scale(1.12)}
+.glz.on{outline-color:var(--marigold)}
+.glz-name{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);font-weight:700;margin-bottom:26px}
+.s3-price{display:flex;align-items:baseline;gap:12px;margin-bottom:26px}
+.s3-price b{font-family:var(--serif);font-size:38px;font-weight:600}
+.s3-price s{color:rgba(246,241,230,.5)}
+.s3-price .off{background:rgba(229,154,47,.18);color:var(--marigold);font-weight:800;font-size:12px;padding:4px 10px;border-radius:6px}
+.s3-hint{margin-top:20px;font-size:12.5px;color:rgba(246,241,230,.55);display:flex;align-items:center;gap:8px}
+/* ============ BENCH ============ */
+#bench{background:var(--cream)}
+.bench-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:start}
+.bench-panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-l);padding:34px}
+.bp-group{margin-bottom:30px}
+.bp-group:last-child{margin-bottom:0}
+.bp-group h4{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--terra);margin-bottom:14px;font-weight:800}
+.opt-row{display:flex;gap:10px;flex-wrap:wrap}
+.opt{border:1.5px solid var(--line);border-radius:var(--r-s);padding:12px 18px;font-weight:700;font-size:14px;background:var(--cream);transition:.25s;display:flex;gap:10px;align-items:center}
+.opt small{color:#8a978c;font-weight:600}
+.opt:hover{border-color:var(--sage);transform:translateY(-2px)}
+.opt.on{border-color:var(--deep);background:var(--deep);color:var(--cream)}
+.opt.on small{color:var(--sage)}
+.glz-opt{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);transition:.25s}
+.glz-opt.on{outline:2px solid var(--deep);outline-offset:3px}
+.bench-sum{background:var(--deep);color:var(--cream);border-radius:var(--r-l);padding:32px;position:sticky;top:96px}
+.bench-sum h3{font-family:var(--serif);font-size:24px;font-weight:600;margin-bottom:20px}
+.bs-line{display:flex;justify-content:space-between;gap:14px;font-size:14px;padding:10px 0;border-bottom:1px dashed rgba(246,241,230,.2)}
+.bs-line span{color:rgba(246,241,230,.7)}
+.bs-line b{font-weight:700}
+.bs-total{display:flex;justify-content:space-between;align-items:baseline;padding-top:18px;margin-top:6px}
+.bs-total span{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}
+.bs-total b{font-family:var(--serif);font-size:34px;font-weight:600;color:var(--marigold)}
+.bench-sum .btn{width:100%;justify-content:center;margin-top:22px}
+.bs-note{font-size:12px;color:rgba(246,241,230,.55);margin-top:14px;text-align:center}
+/* ============ DIWALI ============ */
+#diwali{position:relative;color:#fff;overflow:hidden;padding:110px 0}
+#diwali .bg{position:absolute;inset:0;background:url("https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/51E652778-BACF-4666-94B3-0E145F9C74A63799.png") center/cover;transform:scale(1.1);will-change:transform}
+#diwali::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,10,6,.9),rgba(28,10,6,.55) 55%,rgba(28,10,6,.35))}
+.dw-in{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.dw-kick{color:var(--marigold);font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:800;margin-bottom:14px;display:block}
+.dw-in h2{font-family:var(--serif);font-size:clamp(34px,4.6vw,58px);font-weight:600;line-height:1.05;margin-bottom:18px}
+.dw-in h2 em{font-style:italic;color:var(--marigold)}
+.dw-in p{color:rgba(255,248,235,.85);max-width:46ch;margin-bottom:30px}
+.count{display:flex;gap:14px}
+.cd{background:rgba(253,251,245,.1);border:1px solid rgba(253,251,245,.25);backdrop-filter:blur(8px);border-radius:var(--r-s);padding:16px 10px;min-width:82px;text-align:center}
+.cd b{font-family:var(--serif);font-size:36px;font-weight:600;display:block;line-height:1;color:var(--marigold)}
+.cd span{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,248,235,.7)}
+.dw-card{background:rgba(253,251,245,.08);border:1px solid rgba(253,251,245,.22);backdrop-filter:blur(10px);border-radius:var(--r-l);padding:30px}
+.dw-card h4{font-family:var(--serif);font-size:22px;margin-bottom:16px}
+.dw-card ul{list-style:none;display:grid;gap:12px;margin-bottom:24px}
+.dw-card li{display:flex;gap:12px;font-size:14.5px;color:rgba(255,248,235,.9);align-items:flex-start}
+.dw-card li i{font-style:normal;color:var(--marigold)}
+/* ============ CARE ============ */
+#care{background:var(--paper);border-block:1px solid var(--line)}
+.care-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tab{padding:11px 22px;border-radius:999px;font-weight:700;font-size:14px;border:1.5px solid var(--line);background:var(--cream);transition:.25s}
+.tab.on{background:var(--forest);border-color:var(--forest);color:var(--cream)}
+.tab-panel{display:none;animation:fadeUp .5s var(--ease)}
+.tab-panel.on{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.tab-panel ul{list-style:none;display:grid;gap:14px}
+.tab-panel li{display:flex;gap:13px;font-size:15px;color:#3d4c42}
+.tab-panel li i{font-style:normal;color:var(--terra);font-weight:800}
+.studio-note{margin-top:24px;background:var(--mint);border-left:3px solid var(--forest);border-radius:0 var(--r-s) var(--r-s) 0;padding:16px 20px;font-size:14px;color:var(--forest)}
+.studio-note b{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:5px}
+.calc{background:var(--deep);color:var(--cream);border-radius:var(--r-l);padding:34px}
+.calc h3{font-family:var(--serif);font-size:26px;font-weight:600;margin-bottom:6px}
+.calc>p{font-size:13px;color:rgba(246,241,230,.6);margin-bottom:24px}
+.calc label{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--sage);font-weight:800;margin:16px 0 8px}
+.calc select{width:100%;background:rgba(246,241,230,.08);border:1px solid rgba(246,241,230,.25);color:var(--cream);border-radius:var(--r-s);padding:12px 14px;font:600 14.5px var(--sans);outline:none}
+.calc select option{color:var(--ink)}
+.calc input[type=range]{width:100%;accent-color:var(--marigold)}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button{padding:9px 16px;border-radius:999px;border:1px solid rgba(246,241,230,.3);font-size:13px;font-weight:700;color:rgba(246,241,230,.85);transition:.25s}
+.seg button.on{background:var(--marigold);border-color:var(--marigold);color:var(--deep)}
+.calc-out{margin-top:26px;background:rgba(229,154,47,.12);border:1px dashed rgba(229,154,47,.5);border-radius:var(--r-s);padding:20px;text-align:center}
+.calc-out b{font-family:var(--serif);font-size:32px;color:var(--marigold);font-weight:600}
+.calc-out p{font-size:13.5px;color:rgba(246,241,230,.75);margin-top:6px}
+/* ============ CRAFT ============ */
+#craft{background:var(--cream)}
+.craft-line{position:relative;display:grid;gap:70px}
+.craft-line::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1.5px;background:linear-gradient(var(--line),var(--sage),var(--line))}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative}
+.stage:nth-child(even) .st-img{order:2}
+.st-img{border-radius:var(--r-l);overflow:hidden;aspect-ratio:4/3;box-shadow:var(--sh-m);position:relative}
+.st-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.stage:hover .st-img img{transform:scale(1.07)}
+.st-day{position:absolute;top:16px;left:16px;background:var(--marigold);color:var(--deep);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.st-num{font-family:var(--serif);font-size:70px;font-weight:600;color:var(--line);line-height:1;margin-bottom:6px}
+.st-txt h3{font-family:var(--serif);font-size:30px;font-weight:600;margin-bottom:12px}
+.st-txt p{color:#57685c;font-size:15.5px;max-width:44ch}
+/* ============ REVIEWS ============ */
+#reviews{background:var(--forest);color:var(--cream);overflow:hidden}
+#reviews .kick{color:var(--marigold)}#reviews .kick::before{background:var(--marigold)}
+#reviews .sec-head h2{color:var(--cream)}
+#reviews .sec-head p.lead{color:rgba(246,241,230,.7)}
+.rev-sum{display:flex;gap:40px;align-items:center;background:rgba(12,31,22,.35);border:1px solid rgba(246,241,230,.15);border-radius:var(--r-l);padding:28px 34px;margin-bottom:40px;flex-wrap:wrap}
+.rev-big b{font-family:var(--serif);font-size:64px;font-weight:600;line-height:1;color:var(--marigold)}
+.rev-big span{display:block;font-size:13px;color:rgba(246,241,230,.7);margin-top:4px}
+.rev-bars{flex:1;min-width:240px;display:grid;gap:7px}
+.rb{display:grid;grid-template-columns:34px 1fr 44px;gap:12px;align-items:center;font-size:12px;color:rgba(246,241,230,.75)}
+.rb i{height:6px;border-radius:6px;background:rgba(246,241,230,.15);overflow:hidden;display:block}
+.rb i u{display:block;height:100%;background:var(--marigold);width:0;transition:width 1.4s var(--ease) .3s}
+.rev-ship{font-size:13px;color:rgba(246,241,230,.8);display:grid;gap:6px}
+.rev-ship b{color:var(--marigold)}
+.rev-view{overflow:hidden;position:relative}
+.rev-track{display:flex;gap:22px;transition:transform .7s var(--ease)}
+.rev-card{flex:0 0 calc((100% - 44px)/3);background:var(--cream);color:var(--ink);border-radius:var(--r-m);padding:28px;display:flex;flex-direction:column;gap:14px}
+.rev-card .st{color:var(--marigold);letter-spacing:2px;font-size:15px}
+.rev-card p{font-size:14.5px;color:#3d4c42;flex:1}
+.rev-who{display:flex;gap:12px;align-items:center;border-top:1px solid var(--line);padding-top:14px}
+.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:15px;color:#fff;background:linear-gradient(135deg,var(--forest),var(--sage))}
+.avatar.a2{background:linear-gradient(135deg,var(--terra),var(--marigold))}
+.avatar.a3{background:linear-gradient(135deg,var(--gold),var(--terra-d))}
+.rev-who b{font-size:14px;display:block}
+.rev-who span{font-size:12px;color:#77857a}
+.rev-tag{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--forest);background:var(--mint);border-radius:6px;padding:4px 9px;align-self:flex-start}
+.verified{font-size:11.5px;color:var(--forest);font-weight:700;display:flex;align-items:center;gap:5px}
+.rev-nav{display:flex;gap:10px;justify-content:flex-end;margin-top:26px;align-items:center}
+.rev-nav .icon-btn{border:1px solid rgba(246,241,230,.3)}
+.rev-nav .icon-btn svg{stroke:var(--cream)}
+.rev-nav .icon-btn:hover{background:rgba(246,241,230,.12)}
+.rev-dots{display:flex;gap:7px;margin-right:14px}
+.rev-dots i{width:8px;height:8px;border-radius:50%;background:rgba(246,241,230,.3);transition:.3s;cursor:pointer}
+.rev-dots i.on{background:var(--marigold);width:24px;border-radius:6px}
+/* ============ JOURNAL ============ */
+#journal{background:var(--paper);border-top:1px solid var(--line)}
+.j-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.j-card{border-radius:var(--r-m);overflow:hidden;background:var(--cream);border:1px solid var(--line);transition:.45s var(--ease)}
+.j-card:hover{transform:translateY(-8px);box-shadow:var(--sh-m)}
+.j-img{aspect-ratio:16/10;overflow:hidden}
+.j-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.j-card:hover .j-img img{transform:scale(1.08)}
+.j-body{padding:22px 24px 26px}
+.j-meta{display:flex;gap:12px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);font-weight:800;margin-bottom:10px}
+.j-meta span:last-child{color:#8a978c}
+.j-body h4{font-family:var(--serif);font-size:21px;font-weight:600;line-height:1.3;margin-bottom:10px}
+.j-body p{font-size:14px;color:#57685c;margin-bottom:14px}
+.j-body a{font-weight:800;font-size:13.5px;color:var(--terra);display:inline-flex;gap:7px;align-items:center}
+.j-body a:hover{gap:11px}
+.j-body a{transition:.25s}
+/* ============ NEWSLETTER ============ */
+#newsletter{background:var(--marigold);position:relative;overflow:hidden}
+#newsletter::before{content:"✳";position:absolute;font-size:340px;color:rgba(12,31,22,.07);top:-70px;right:-40px;line-height:1}
+.nl-in{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;position:relative}
+.nl-in h2{font-family:var(--serif);font-size:clamp(30px,4vw,50px);font-weight:600;color:var(--deep);line-height:1.08;margin-bottom:14px}
+.nl-in p{color:rgba(28,20,6,.75);max-width:44ch}
+.nl-form{display:flex;gap:10px;background:var(--paper);padding:10px;border-radius:999px;box-shadow:var(--sh-m)}
+.nl-form input{flex:1;border:none;outline:none;background:none;font:600 15px var(--sans);padding:12px 18px;color:var(--ink)}
+.nl-perks{display:flex;gap:18px;margin-top:18px;flex-wrap:wrap;font-size:12.5px;font-weight:700;color:rgba(28,20,6,.7)}
+/* ============ FOOTER ============ */
+footer{background:var(--deep);color:var(--cream);padding:80px 0 0}
+.f-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr 1fr;gap:44px;padding-bottom:60px}
+.f-grid h5{font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--marigold);margin-bottom:18px}
+.f-grid ul{list-style:none;display:grid;gap:10px}
+.f-grid ul a{font-size:14px;color:rgba(246,241,230,.75);transition:.2s}
+.f-grid ul a:hover{color:var(--marigold);padding-left:5px}
+.f-brand p{color:rgba(246,241,230,.7);font-size:14px;margin:16px 0 22px;max-width:34ch}
+.f-hours{display:grid;gap:8px;font-size:13.5px;color:rgba(246,241,230,.75)}
+.f-hours div{display:flex;justify-content:space-between;gap:20px;border-bottom:1px dashed rgba(246,241,230,.15);padding-bottom:8px}
+.f-hours b{color:var(--cream);font-weight:600}
+.pay-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.pay{font-size:11px;font-weight:800;letter-spacing:.08em;border:1px solid rgba(246,241,230,.3);border-radius:7px;padding:6px 11px;color:rgba(246,241,230,.85)}
+.f-bottom{border-top:1px solid rgba(246,241,230,.12);padding:22px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:rgba(246,241,230,.55)}
+.f-bottom b{color:var(--marigold)}
+/* ============ CART ============ */
+#overlay{position:fixed;inset:0;background:rgba(12,31,22,.5);backdrop-filter:blur(4px);z-index:1000;opacity:0;visibility:hidden;transition:.4s}
+#overlay.open{opacity:1;visibility:visible}
+#cart{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:var(--paper);z-index:1100;transform:translateX(105%);transition:.5s var(--ease);display:flex;flex-direction:column;box-shadow:var(--sh-l)}
+#cart.open{transform:none}
+.cart-head{display:flex;justify-content:space-between;align-items:center;padding:22px 26px;border-bottom:1px solid var(--line)}
+.cart-head h3{font-family:var(--serif);font-size:23px;font-weight:600}
+.cart-ship{padding:14px 26px;background:var(--mint);font-size:12.5px;color:var(--forest);font-weight:600}
+.ship-bar{height:5px;background:rgba(29,66,48,.15);border-radius:5px;margin-top:8px;overflow:hidden}
+.ship-bar i{display:block;height:100%;width:0;background:var(--forest);border-radius:5px;transition:.6s var(--ease)}
+.cart-items{flex:1;overflow-y:auto;padding:18px 26px;display:grid;gap:16px;align-content:start}
+.ci{display:grid;grid-template-columns:74px 1fr auto;gap:14px;align-items:center;animation:fadeUp .4s var(--ease)}
+.ci img{width:74px;height:74px;object-fit:cover;border-radius:var(--r-s)}
+.ci b{font-size:14px;display:block;line-height:1.3}
+.ci span{font-size:12.5px;color:#77857a}
+.qty{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;margin-top:8px}
+.qty button{font-size:15px;font-weight:800;color:var(--forest);width:18px}
+.qty span{font-size:13px;font-weight:700}
+.ci-r{text-align:right}
+.ci-r b{font-size:14.5px}
+.ci-r button{font-size:11.5px;color:#a0aba1;text-decoration:underline;margin-top:8px}
+.cart-empty{text-align:center;padding:60px 20px;color:#77857a}
+.cart-empty .serif{font-size:22px;color:var(--ink);display:block;margin-bottom:8px}
+.cart-foot{border-top:1px solid var(--line);padding:22px 26px}
+.cf-line{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px;color:#57685c}
+.cf-total{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px}
+.cf-total b{font-family:var(--serif);font-size:28px;font-weight:600}
+.cart-foot .btn{width:100%;justify-content:center}
+.cf-note{text-align:center;font-size:11.5px;color:#8a978c;margin-top:12px}
+/* toast / floats */
+#toasts{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);z-index:4000;display:grid;gap:10px;justify-items:center}
+.toast{background:var(--deep);color:var(--cream);padding:13px 24px;border-radius:999px;font-size:13.5px;font-weight:700;box-shadow:var(--sh-l);display:flex;gap:10px;align-items:center;animation:tIn .45s var(--ease)}
+.toast i{font-style:normal}
+@keyframes tIn{from{opacity:0;transform:translateY(20px) scale(.9)}}
+.toast.out{opacity:0;transform:translateY(14px);transition:.4s}
+.wa-float{position:fixed;right:24px;bottom:24px;z-index:950;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.4);transition:.3s var(--ease);animation:floaty 4s ease-in-out infinite}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+#toTop{position:fixed;left:24px;bottom:24px;z-index:950;width:48px;height:48px;border-radius:50%;background:var(--deep);color:var(--cream);display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(14px);transition:.4s var(--ease)}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+/* ============ RESPONSIVE ============ */
+@media(max-width:1080px){
+  .p-grid{grid-template-columns:repeat(3,1fr)}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .s3-grid,.bench-grid,.care-grid,.dw-in,.nl-in{grid-template-columns:1fr}
+  .craft-line::before{display:none}
+  .stage{grid-template-columns:1fr;gap:26px}
+  .stage:nth-child(even) .st-img{order:0}
+  .rev-card{flex:0 0 calc((100% - 22px)/2)}
+  .mega-grid{grid-template-columns:1fr 1fr}
+  .mega-promo{display:none}
+}
+@media(max-width:820px){
+  .nav-links{display:none}
+  .burger{display:grid}
+  .trust-grid{grid-template-columns:1fr 1fr}
+  .trust-item{border-left:none;border-top:1px solid var(--line)}
+  .p-grid{grid-template-columns:repeat(2,1fr)}
+  .j-grid{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .hero-card{display:none}
+  .bench-sum{position:static}
+  section{padding:72px 0}
+}
+@media(max-width:560px){
+  .p-grid,.cat-grid,.trust-grid{grid-template-columns:1fr}
+  .rev-card{flex:0 0 100%}
+  .f-grid{grid-template-columns:1fr}
+  .hero-stats{gap:26px}
+  .count{flex-wrap:wrap}
+  .nl-form{flex-direction:column;border-radius:var(--r-m)}
+  .nl-form .btn{justify-content:center}
+}
+/* mobile drawer nav */
+#mMenu{position:fixed;inset:0;z-index:1300;background:var(--paper);transform:translateX(-102%);transition:.5s var(--ease);overflow-y:auto;padding:26px 6%}
+#mMenu.open{transform:none}
+.mm-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+.mm-sec{border-bottom:1px solid var(--line);padding:16px 0}
+.mm-sec>button,.mm-sec>a{width:100%;display:flex;justify-content:space-between;align-items:center;font-family:var(--serif);font-size:22px;font-weight:600}
+.mm-subs{display:none;flex-wrap:wrap;gap:8px;padding-top:14px}
+.mm-sec.open .mm-subs{display:flex}
+.mm-subs button{font-size:12.5px;font-weight:700;padding:8px 14px;border-radius:999px;background:var(--mint);color:var(--forest)}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader"><div class="pl-inner">
+  <svg class="pl-leaf" viewBox="0 0 64 64" fill="none"><path d="M32 60C32 34 44 16 58 8c2 22-6 44-26 52Zm0 0C32 40 22 26 8 20c-2 18 6 34 24 40Z" stroke="#e59a2f" stroke-width="2.5" stroke-linecap="round"/><path d="M32 60V30" stroke="#7ea88d" stroke-width="2.5" stroke-linecap="round"/></svg>
+  <h3>POT & PLANTS</h3><p>Studio Nursery · India</p>
+  <div class="pl-bar"><i></i></div>
+</div></div>
+
+<!-- ANNOUNCE -->
+<div class="announce" id="announce">
+  <span class="on">🚚 Free shipping across India on orders over <b>₹999</b></span>
+  <span>💳 UPI · Cards · <b>Cash on Delivery</b> available</span>
+  <span>🌱 <b>7-day Plant Promise</b> — free replacement, no questions</span>
+  <span>🪔 <b>Diwali gifting</b> pre-orders now open — combos from ₹799</span>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="wrap nav">
+    <a class="logo" href="#hero" aria-label="POT and PLANTS home">
+      <svg class="lg-leaf" viewBox="0 0 64 64" fill="none"><path d="M32 60C32 34 44 16 58 8c2 22-6 44-26 52Zm0 0C32 40 22 26 8 20c-2 18 6 34 24 40Z" fill="#1d4230"/><path d="M32 60V30" stroke="#c4673f" stroke-width="3" stroke-linecap="round"/></svg>
+      POT <em style="color:var(--terra)">&amp;</em> PLANTS
+    </a>
+    <nav class="nav-links">
+      <button id="shopBtn">Shop ▾</button>
+      <a href="#bench">Potting Bench</a>
+      <a href="#care">Care</a>
+      <a href="#craft">Craft</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#journal">Journal</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn" id="wishBtn" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.7-9.4-9A5.4 5.4 0 0 1 12 6.6 5.4 5.4 0 0 1 21.4 11c-1.9 4.3-9.4 9-9.4 9Z"/></svg>
+        <span class="pip" id="wishPip">0</span>
+      </button>
+      <button class="icon-btn" id="cartBtn" aria-label="Cart">
+        <svg viewBox="0 0 24 24"><path d="M6 7h12l1.5 13h-15L6 7Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+        <span class="pip" id="cartPip">0</span>
+      </button>
+      <a href="#shop" class="btn btn-dark" style="padding:11px 20px">Shop now</a>
+      <button class="icon-btn burger" id="burger" aria-label="Menu">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <!-- MEGA MENU -->
+  <div class="mega" id="mega">
+    <div class="wrap mega-grid">
+      <div><h5>Indoor &amp; Vastu</h5><ul>
+        <li><a href="#shop" data-goto="indoor">Air-purifying plants</a></li>
+        <li><a href="#shop" data-goto="indoor">Low-light survivors</a></li>
+        <li><a href="#shop" data-goto="vastu">Money plant (Pothos)</a></li>
+        <li><a href="#shop" data-goto="herbs">Tulsi &amp; Ayurvedic</a></li>
+        <li><a href="#shop" data-goto="vastu">Lucky bamboo &amp; Jade</a></li>
+      </ul></div>
+      <div><h5>Garden &amp; Kitchen</h5><ul>
+        <li><a href="#shop" data-goto="outdoor">Marigold · Rose · Hibiscus</a></li>
+        <li><a href="#shop" data-goto="outdoor">Jasmine (Mogra) &amp; climbers</a></li>
+        <li><a href="#shop" data-goto="fruit">Mango · Lemon · Guava</a></li>
+        <li><a href="#shop" data-goto="herbs">Mint · Coriander · Curry leaf</a></li>
+        <li><a href="#shop" data-goto="herbs">Lemongrass &amp; kitchen kits</a></li>
+      </ul></div>
+      <div><h5>Collector &amp; Pots</h5><ul>
+        <li><a href="#shop" data-goto="succulents">Succulents &amp; cacti</a></li>
+        <li><a href="#shop" data-goto="bonsai">Ficus &amp; Jade bonsai</a></li>
+        <li><a href="#shop" data-goto="bonsai">Variegated rare drops</a></li>
+        <li><a href="#shop" data-goto="pots">Hand-thrown terracotta</a></li>
+        <li><a href="#shop" data-goto="pots">Glazed ceramic planters</a></li>
+      </ul></div>
+      <a class="mega-promo" href="#shop" data-goto="bonsai">
+        <img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/81E652778-BACF-4666-94B3-0E145F9C74A61917.png" alt="Variegated Monstera albo">
+        <div><strong>Rare Drop Fridays</strong><span>Monstera albo · 12 pots only · every Friday 6 pm</span></div>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- SEARCH -->
+<div id="searchOv"><form class="search-box" id="searchForm">
+  <input id="searchInput" placeholder="Search monstera, tulsi, bonsai, terracotta…" autocomplete="off">
+  <button class="btn btn-dark" type="submit" style="padding:12px 22px">Search</button>
+</form></div>
+
+<!-- MOBILE MENU -->
+<div id="mMenu">
+  <div class="mm-head">
+    <span class="logo">POT <em style="color:var(--terra)">&amp;</em> PLANTS</span>
+    <button class="icon-btn" id="mmClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="mm-sec"><button data-mm>Indoor &amp; Vastu <span>+</span></button>
+    <div class="mm-subs"><button data-goto="indoor">Air-purifying</button><button data-goto="indoor">Low-light</button><button data-goto="vastu">Money plant</button><button data-goto="herbs">Tulsi</button></div></div>
+  <div class="mm-sec"><button data-mm>Garden, Fruit &amp; Kitchen <span>+</span></button>
+    <div class="mm-subs"><button data-goto="outdoor">Flowering</button><button data-goto="fruit">Fruit trees</button><button data-goto="herbs">Herbs</button></div></div>
+  <div class="mm-sec"><button data-mm>Collector &amp; Pots <span>+</span></button>
+    <div class="mm-subs"><button data-goto="succulents">Succulents</button><button data-goto="bonsai">Bonsai &amp; rare</button><button data-goto="pots">Planters</button></div></div>
+  <div class="mm-sec"><a href="#bench">Potting Bench</a></div>
+  <div class="mm-sec"><a href="#care">Plant Care</a></div>
+  <div class="mm-sec"><a href="#craft">Our Craft</a></div>
+  <div class="mm-sec"><a href="#reviews">Reviews</a></div>
+  <div class="mm-sec"><a href="#journal">Journal</a></div>
+</div>
+
+<main>
+<!-- HERO -->
+<section id="hero" style="padding:0">
+  <div class="hero-media">
+    <!-- Drop your own loop here: <video autoplay muted loop playsinline src="assets/hero-loop.mp4"></video> -->
+    <div class="kb" style="background-image:url('https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/01E652778-BACF-4666-94B3-0E145F9C74A62870.png')"></div>
+    <div class="kb" style="background-image:url('https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/51E652778-BACF-4666-94B3-0E145F9C74A65485.png')"></div>
+    <div class="kb" style="background-image:url('https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/71E652778-BACF-4666-94B3-0E145F9C74A69222.png')"></div>
+  </div>
+  <div class="hero-shade"></div>
+  <canvas id="leafCanvas"></canvas>
+  <div class="hero-in">
+    <span class="hero-kick"><i></i> Est. 1998 · Now rooting across India</span>
+    <h1><span class="ln"><i>Every root</i></span><span class="ln"><i>deserves a</i></span><span class="ln"><i><em>beautiful</em> home.</i></span></h1>
+    <p class="hero-sub">India's garden store. An MSME-registered nursery from Haryana. We grow live plants and stock honest garden gear — the same products trusted on Amazon, Flipkart & Meesho, now shipped alive to your door, anywhere in India.</p>
+    <div class="hero-ctas">
+      <a href="#shop" class="btn btn-terra">Shop bestsellers <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      <a href="#bench" class="btn btn-light">Build your pairing <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><b data-count="59">0</b><span>Products curated</span></div>
+      <div class="hstat"><b data-count="5">0</b><span>Marketplaces served</span></div>
+      <div class="hstat"><b data-count="19" data-suffix="">0</b><span>Amazon listings</span></div>
+      <div class="hstat"><b data-count="12000" data-suffix="+">0</b><span>Monthly capacity</span></div>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div><div class="stars">★★★★★</div><b>4.9 / 5 · 12,480 reviews</b><span>Verified buyers · Gurgaon to Bhubaneswar</span></div>
+  </div>
+  <div class="scroll-cue">Scroll<i></i></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee"><div class="mq-track" id="mqTrack">
+  <span>Monstera deliciosa <b>✳</b></span><span>Tulsi <b>✳</b></span><span>Marigold <b>✳</b></span><span>Ficus lyrata <b>✳</b></span><span>Money plant <b>✳</b></span><span>Sansevieria <b>✳</b></span><span>Mogra jasmine <b>✳</b></span><span>Pilea <b>✳</b></span><span>Calathea <b>✳</b></span><span>Lucky bamboo <b>✳</b></span><span>Hibiscus <b>✳</b></span><span>Pothos <b>✳</b></span>
+</div></div>
+
+<!-- TRUST -->
+<div class="trust"><div class="wrap trust-grid">
+  <div class="trust-item"><span class="ti"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg></span><div><b>PAN-India delivery</b><p>3–6 days, live-plant safe packaging. Metro same-week.</p></div></div>
+  <div class="trust-item"><span class="ti"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>7-day Plant Promise</b><p>Plant unhappy on arrival? Free replacement, no questions.</p></div></div>
+  <div class="trust-item"><span class="ti"><svg viewBox="0 0 24 24"><path d="M6 3h12l-1.5 18h-9L6 3Z" transform="rotate(0)"/><path d="M8 7h8M8 11h8M12 7v10" transform="translate(0,-1) scale(1)"/><path d="M7 4h10M7 8h10M12 8c-2 0-3 1.2-3 2.6 0 3 6 1.6 6 4.4 0 1.5-1.2 2.5-3 2.5s-3-1-3-2.5M12 4v15" stroke-width="0"/><path d="M7.5 4h9M7.5 7.5h9M12 7.5c-2.2 0-3.4 1.1-3.4 2.4 0 2.9 6.8 1.5 6.8 4.3 0 1.4-1.4 2.4-3.4 2.4s-3.4-1-3.4-2.4M12 4v14.5"/></svg></span><div><b>UPI · Cards · COD</b><p>GPay, PhonePe, Paytm, all cards &amp; cash on delivery.</p></div></div>
+  <div class="trust-item"><span class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3M12 9c1.8 0 3 1.2 3 3s-1.2 3-3 3-3-1.2-3-3"/></svg></span><div><b>Studio-thrown pots</b><p>Nothing slip-cast. Vastu-friendly &amp; pet-safe picks labelled.</p></div></div>
+</div></div>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div><span class="kick">01 — Shop by category</span><h2>Nine worlds of <em>green</em>, one studio.</h2></div>
+      <p class="lead">From Vastu-approved money plants to collector bonsai and classic Indian terracotta — every category is stocked and quality-checked by our own team.</p>
+    </div>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div><span class="kick">02 — Bestsellers</span><h2>Loved across <em>India</em>, shipped from Gurgaon.</h2></div>
+      <p class="lead">Live prices, honest MRPs. Every plant ships potted, watered and acclimatised — never bare-root.</p>
+    </div>
+    <div class="chips" id="chips" data-reveal></div>
+    <div class="p-grid" id="pGrid"></div>
+  </div>
+</section>
+
+<!-- 3D STUDIO -->
+<section id="studio3d">
+  <div class="wrap s3-grid">
+    <div data-reveal>
+      <div id="potCanvas"></div>
+      <div id="potFallback"><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/31E652778-BACF-4666-94B3-0E145F9C74A62927.png" alt="Hand-thrown terracotta pots"></div>
+    </div>
+    <div class="s3-side" data-reveal style="--d:.15s">
+      <span class="kick">03 — Why buy from us</span>
+      <h2>Honest prices. <em>Real stock.</em></h2>
+      <p>One shop, one team, zero middlemen. Ordering here supports an MSME-registered Indian nursery — and each listing mirrors what's live on Amazon, Flipkart &amp; Meesho.</p>
+      <div class="glaze-row" id="glazeRow">
+        <button class="glz on" data-c="#b4643c" data-r=".6" data-m=".05" style="background:#b4643c" title="Raw Terracotta"></button>
+        <button class="glz" data-c="#7fa892" data-r=".25" data-m=".15" style="background:#7fa892" title="Celadon"></button>
+        <button class="glz" data-c="#2e4a68" data-r=".2" data-m=".25" style="background:#2e4a68" title="Indigo Night"></button>
+        <button class="glz" data-c="#e59a2f" data-r=".3" data-m=".2" style="background:#e59a2f" title="Marigold"></button>
+        <button class="glz" data-c="#22201d" data-r=".85" data-m=".05" style="background:#22201d" title="Matte Charcoal"></button>
+      </div>
+      <div class="glz-name" id="glzName">Glaze · Raw Terracotta</div>
+      <div class="s3-price"><b>₹899</b><s>₹1,999</s><span class="off">27% off</span></div>
+      <button class="btn btn-terra" data-add3d>Chat with us on WhatsApp <svg viewBox="0 0 24 24"><path d="M6 7h12l1.5 13h-15L6 7Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg></button>
+      <div class="s3-hint">↔ Drag the pot to rotate · hand-finished pricing, honest & tested</div>
+    </div>
+  </div>
+</section>
+
+<!-- BENCH -->
+<section id="bench">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div><span class="kick">04 — The potting bench</span><h2>Build your <em>order</em>.</h2></div>
+      <p class="lead">Pick a combination and we'll confirm stock, pack it and ship it — with a WhatsApp confirmation before dispatch.</p>
+    </div>
+    <div class="bench-grid">
+      <div class="bench-panel" data-reveal>
+        <div class="bp-group"><h4>1 · Pick your products</h4><div class="opt-row" id="bpPot">
+          <button class="opt on" data-price="1450" data-name="Red Clay Terracotta Pot 6">Red Clay Terracotta Pot 6" <small>₹89</small></button>
+          <button class="opt" data-price="199" data-name="Cream Ceramic Set of 2">Cream Ceramic Set of 2 <small>₹199</small></button>
+          <button class="opt" data-price="249" data-name="Hanging Planter Set of 3">Hanging Planter Set of 3 <small>₹249</small></button>
+        </div></div>
+        <div class="bp-group"><h4>2 · Add gift wrap (optional)</h4><div class="opt-row" id="bpGlz">
+          <button class="glz-opt on" style="background:#b4643c" data-name="Standard pack" data-price="0" title="Standard pack"></button>
+          <button class="glz-opt" style="background:#7fa892" data-name="Gift wrap + tag" data-price="49" title="Celadon"></button>
+          <button class="glz-opt" style="background:#2e4a68" data-name="Premium gift box" data-price="99" title="Indigo Night"></button>
+          <button class="glz-opt" style="background:#e59a2f" data-name="Marigold" data-price="120" title="Marigold"></button>
+          <button class="glz-opt" style="background:#22201d" data-name="Matte Charcoal" data-price="150" title="Matte Charcoal"></button>
+        </div></div>
+        <div class="bp-group"><h4>3 · Choose your plant</h4><div class="opt-row" id="bpPlant">
+          <button class="opt on" data-price="649" data-name="Money Plant 2ft">Money Plant 2ft <small>₹129</small></button>
+          <button class="opt" data-price="199" data-name="Snake Plant Large">Snake Plant Large <small>₹199</small></button>
+          <button class="opt" data-price="199" data-name="Money Plant Variegated 1.5ft">Money Plant Variegated <small>₹199</small></button>
+          <button class="opt" data-price="149" data-name="Self Watering Pot">Self Watering Pot <small>₹149</small></button>
+          <button class="opt" data-price="69" data-name="Tulsi Plant Holy Basil">Tulsi Plant Holy Basil <small>₹69</small></button>
+        </div></div>
+      </div>
+      <aside class="bench-sum" data-reveal style="--d:.15s">
+        <h3>Your pairing</h3>
+        <div class="bs-line"><span id="sumPot">Red Clay Terracotta Pot 6</span><b id="sumPotP">₹899</b></div>
+        <div class="bs-line"><span id="sumGlz">Standard pack</span><b id="sumGlzP">incl.</b></div>
+        <div class="bs-line"><span id="sumPlant">Money Plant Green 2ft</span><b id="sumPlantP">₹649</b></div>
+        <div class="bs-line"><span>Care card included</span><b>free</b></div>
+        <div class="bs-total"><span>Total</span><b id="sumTotal">₹2,099</b></div>
+        <button class="btn btn-terra" id="addPairing">Add pairing to cart <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        <p class="bs-note">Ships in protective packaging with tracking. Same-day dispatch on weekday orders before 2 PM.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- DIWALI -->
+<section id="diwali">
+  <div class="bg" id="dwBg"></div>
+  <div class="wrap dw-in">
+    <div data-reveal>
+      <span class="dw-kick">🪔 Festival edit · Diwali 2026</span>
+      <h2>Gift something that <em>outlives the mithai.</em></h2>
+      <p>Curated plant-and-pot combos in festive marigold &amp; terracotta planters, with hand-written cards in English or Hindi. Corporate bulk orders welcome.</p>
+      <div class="count" id="count">
+        <div class="cd"><b id="cdD">--</b><span>Days</span></div>
+        <div class="cd"><b id="cdH">--</b><span>Hours</span></div>
+        <div class="cd"><b id="cdM">--</b><span>Mins</span></div>
+        <div class="cd"><b id="cdS">--</b><span>Secs</span></div>
+      </div>
+    </div>
+    <div class="dw-card" data-reveal style="--d:.15s">
+      <h4>The Diwali Box · ₹1,899</h4>
+      <ul>
+        <li><i>✳</i> Money plant in marigold-glazed planter (Vastu-approved for prosperity)</li>
+        <li><i>✳</i> Rama Tulsi in hand-thrown terracotta with brass-look saucer</li>
+        <li><i>✳</i> Marigold &amp; mogra duo for the entrance</li>
+        <li><i>✳</i> Diya-shaped ceramic tray + hand-written gift card</li>
+      </ul>
+      <button class="btn btn-light" data-addbox>Reserve the Diwali Box <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- CARE -->
+<section id="care">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div><span class="kick">05 — Plant care, honestly</span><h2>Four things that actually keep plants <em>alive</em>.</h2></div>
+      <p class="lead">No mystique, no 40-step routines. Written by our glasshouse team, tested on Indian balconies and Indian summers.</p>
+    </div>
+    <div class="care-grid">
+      <div data-reveal>
+        <div class="tabs" id="careTabs">
+          <button class="tab on" data-t="w">Watering</button><button class="tab" data-t="l">Light</button><button class="tab" data-t="s">Soil &amp; Food</button><button class="tab" data-t="r">Repotting</button>
+        </div>
+        <div class="tab-panel on" data-p="w"><ul>
+          <li><i>01</i> Water thoroughly until it runs from the drainage hole — then stop. Little sips kill more plants than drought.</li>
+          <li><i>02</i> The finger test wins: top 3 cm dry = water; damp = walk away.</li>
+          <li><i>03</i> Monsoon means slower. Cut frequency ~40% between July and September in most Indian cities.</li>
+          <li><i>04</i> Use room-temperature water; for ferns &amp; calathea, let tap water sit overnight.</li>
+        </ul><div class="studio-note"><b>Studio note</b>Terracotta pots dry soil faster than plastic or glazed ones. Same plant, same room — check both.</div></div>
+        <div class="tab-panel" data-p="l"><ul>
+          <li><i>01</i> Bright, indirect is the universal default — an east window, or a metre back from a south one.</li>
+          <li><i>02</i> Rotate a quarter turn weekly so growth stays even instead of leaning glassward.</li>
+          <li><i>03</i> Match window to plant: south suits cacti &amp; succulents; north suits ferns &amp; pothos.</li>
+          <li><i>04</i> Leggy stems and pale leaves are a plant asking politely to be moved closer to the light.</li>
+        </ul><div class="studio-note"><b>Studio note</b>"Low-light tolerant" doesn't mean loves the dark — it means survives it. Growth slows, watering needs drop.</div></div>
+        <div class="tab-panel" data-p="s"><ul>
+          <li><i>01</i> Aroid mix: potting soil, cocopeat &amp; perlite at 2:1:1. Chunky beats dense.</li>
+          <li><i>02</i> Cacti &amp; succulents want extra grit — at least a third mineral by volume.</li>
+          <li><i>03</i> Feed monthly in growing season at half the label's strength. More is not kinder.</li>
+          <li><i>04</i> Flush pots every 3–4 months with plain water to wash out fertiliser salts.</li>
+        </ul><div class="studio-note"><b>Studio note</b>Every POT & PLANTS pot ships with a care card matched to the plant inside it. Keep it; it's written by humans.</div></div>
+        <div class="tab-panel" data-p="r"><ul>
+          <li><i>01</i> Repot in spring or post-monsoon, and only when roots circle the drainage holes.</li>
+          <li><i>02</i> One size up, max two. A pot that's too big holds wet soil and sulks.</li>
+          <li><i>03</i> Terracotta breathes; size up slightly more cautiously than with plastic nursery pots.</li>
+          <li><i>04</i> Water the day after, not before — slightly dry roots slide out cleanly.</li>
+        </ul><div class="studio-note"><b>Studio note</b>Stuck with your repot? Send us photos on WhatsApp and we'll guide you free, forever.</div></div>
+      </div>
+      <div class="calc" data-reveal style="--d:.15s">
+        <h3>The Watering Calculator</h3>
+        <p>A studio rule of thumb — always check the soil before trusting a number.</p>
+        <label>Your plant</label>
+        <select id="cPlant">
+          <option value="7">Monstera deliciosa</option><option value="4">Boston fern</option><option value="5">Calathea</option>
+          <option value="8">Fiddle-leaf fig</option><option value="14">Sansevieria</option><option value="18">Succulent / cactus</option><option value="3">Tulsi / herbs</option>
+        </select>
+        <label>Pot diameter — <span id="cDiaV">14</span> cm</label>
+        <input type="range" id="cDia" min="8" max="36" value="14">
+        <label>Light level</label>
+        <div class="seg" id="cLight"><button data-f="1.3">Low</button><button class="on" data-f="1">Bright, indirect</button><button data-f="0.8">Direct sun</button></div>
+        <label>Season</label>
+        <div class="seg" id="cSeason"><button class="on" data-f="1">Growing · Feb–Sep</button><button data-f="1.6">Resting · Oct–Jan</button></div>
+        <div class="calc-out"><b id="cDays">7 days</b><p id="cMl">≈ 310 ml, poured slowly until it drains.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CRAFT -->
+<section id="craft">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div><span class="kick">06 — The craft</span><h2>From seedling to your <em>windowsill</em>.</h2></div>
+      <p class="lead">Four stages, honest sourcing, zero middlemen. Every product listed here is stocked,checked and packed by the same small Haryana team.</p>
+    </div>
+    <div class="craft-line">
+      <div class="stage" data-reveal><div class="st-img"><span class="st-day">Step 1 · Sourcing</span><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/71E652778-BACF-4666-94B3-0E145F9C74A666339.png" alt="Wedging and throwing clay" loading="lazy"></div>
+        <div class="st-txt"><div class="st-num">01</div><h3>Sourcing &amp; selection</h3><p>Every plant and pot is picked with our own team — healthy roots, correct variety, honest sizing. Nothing grey-market, nothing stressed. What we list is what we would plant at home.</p></div></div>
+      <div class="stage" data-reveal><div class="st-img"><span class="st-day">Step 2 · Quality check</span><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/41E652778-BACF-4666-94B3-0E145F9C74A62200.png" alt="Bone-dry greenware stacked for bisque firing" loading="lazy"></div>
+        <div class="st-txt"><div class="st-num">02</div><h3>Checking &amp; grade sorting</h3><p>Every item is inspected by hand — pots checked for cracks, plants checked for pests and root health. Weak stock never makes it to the listing.</p></div></div>
+      <div class="stage" data-reveal><div class="st-img"><span class="st-day">Step 3 · Packing</span><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/21E652778-BACF-4666-94B3-0E145F9C74A65896.png" alt="Glazed ceramic pots stacked" loading="lazy"></div>
+        <div class="st-txt"><div class="st-num">03</div><h3>Careful packing</h3><p>Plants are watered, potted and sealed; pots, tools &amp; soil are packed with edge protection. Triple-layer boxes we've tested against real courier abuse.</p></div></div>
+      <div class="stage" data-reveal><div class="st-img"><span class="st-day">Step 4 · Dispatch</span><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/51E652778-BACF-4666-94B3-0E145F9C74A65485.png" alt="Watering a freshly potted plant" loading="lazy"></div>
+        <div class="st-txt"><div class="st-num">04</div><h3>Dispatch &amp; tracking</h3><p>Same-day dispatch on weekday orders before 2 PM. Every parcel gets a tracking link and a care card matched to what's inside.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div><span class="kick">07 — Kind words</span><h2>From our customers' shelves, across India.</h2></div>
+      <p class="lead">We keep the notes people send us. Some arrive with photographs of the corner a pot now lives in — those get pinned in our packing room.</p>
+    </div>
+    <div class="rev-sum" data-reveal>
+      <div class="rev-big"><b>4.9</b><span>★★★★★ · 12,480 verified reviews</span></div>
+      <div class="rev-bars" id="revBars">
+        <div class="rb"><span>5 ★</span><i><u data-w="86%"></u></i><span>86%</span></div>
+        <div class="rb"><span>4 ★</span><i><u data-w="10%"></u></i><span>10%</span></div>
+        <div class="rb"><span>3 ★</span><i><u data-w="3%"></u></i><span>3%</span></div>
+        <div class="rb"><span>2 ★</span><i><u data-w="1%"></u></i><span>1%</span></div>
+      </div>
+      <div class="rev-ship"><span><b>98.2%</b> arrived alive &amp; damage-free</span><span><b>4.2 days</b> average delivery, metro India</span><span><b>31%</b> of orders are repeat or gifted</span></div>
+    </div>
+    <div class="rev-view" data-reveal><div class="rev-track" id="revTrack"></div></div>
+    <div class="rev-nav">
+      <div class="rev-dots" id="revDots"></div>
+      <button class="icon-btn" id="revPrev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button class="icon-btn" id="revNext" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNAL -->
+<section id="journal">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div><span class="kick">08 — The studio journal</span><h2>Notes from the nursery floor &amp; the packing bench.</h2></div>
+      <p class="lead">Click any entry to read. New notes every fortnight.</p>
+    </div>
+    <div class="j-grid">
+      <article class="j-card" data-reveal><div class="j-img"><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/31E652778-BACF-4666-94B3-0E145F9C74A62927.png" alt="Terracotta pots breathing" loading="lazy"></div>
+        <div class="j-body"><div class="j-meta"><span>Materials</span><span>Aug 12, 2026 · 6 min</span></div>
+        <h4>Why terracotta pots are still the best home for monsoon roots</h4>
+        <p>The humble clay pot quietly does the work of an engineer. On drainage, evaporation, and why we still stock it alongside plastic & glazed.</p>
+        <a href="#journal">Read the entry →</a></div></article>
+      <article class="j-card" data-reveal style="--d:.12s"><div class="j-img"><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/41E652778-BACF-4666-94B3-0E145F9C74A65044.png" alt="Pothos on a balcony crate" loading="lazy"></div>
+        <div class="j-body"><div class="j-meta"><span>Care</span><span>Jul 28, 2026 · 4 min</span></div>
+        <h4>Repotting without the drama: a 20-minute Sunday ritual</h4>
+        <p>One tarp, two pots, zero casualties. The exact sequence our glasshouse team uses every post-monsoon.</p>
+        <a href="#journal">Read the entry →</a></div></article>
+      <article class="j-card" data-reveal style="--d:.24s"><div class="j-img"><img src="https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/31E652778-BACF-4666-94B3-0E145F9C74A66534.png" alt="Glazed pot close-up" loading="lazy"></div>
+        <div class="j-body"><div class="j-meta"><span>Kiln log</span><span>Jun 30, 2026 · 5 min</span></div>
+        <h4>Restock notes: what sold out, what we added this month</h4>
+        <p>Money plants twice, snake plants thrice, and the grow bag bundle everyone asked for. Full restock log inside.</p>
+        <a href="#journal">Read the entry →</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter">
+  <div class="wrap nl-in">
+    <div data-reveal><h2>Join the potting list.</h2>
+      <p>Restock alerts, seasonal care notes for Indian climates, nursery discount drops and festival gifting previews. One letter a month — no weeds.</p>
+      <div class="nl-perks"><span>✳ 10% off your first order</span><span>✳ Rare-drop early access</span><span>✳ Monsoon care alerts</span></div>
+    </div>
+    <form class="nl-form" id="nlForm" data-reveal style="--d:.15s">
+      <input type="email" required placeholder="you@example.in" aria-label="Email">
+      <button class="btn btn-dark" type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap f-grid">
+    <div class="f-brand">
+      <span class="logo" style="color:var(--cream)">POT <em style="color:var(--terra)">&amp;</em> PLANTS</span>
+      <p>A registered Indian nursery. Everything sold here is stocked, packed and shipped by our own Gurgaon team..</p>
+      <div class="f-hours">
+        <div><span>Mon – Sat</span><b>9:00 – 18:00</b></div>
+        <div><span>Sunday</span><b>10:00 – 14:00</b> </div>
+        <div><span>Fri evening</span><b>Stock audit · by appt</b></div>
+      </div>
+    </div>
+    <div><h5>Shop</h5><ul>
+      <li><a href="#shop" data-goto="indoor">Indoor plants</a></li><li><a href="#shop" data-goto="vastu">Vastu &amp; auspicious</a></li>
+      <li><a href="#shop" data-goto="outdoor">Outdoor &amp; flowering</a></li><li><a href="#shop" data-goto="fruit">Fruit plants</a></li>
+      <li><a href="#shop" data-goto="bonsai">Bonsai &amp; rare</a></li><li><a href="#shop" data-goto="pots">Pots &amp; planters</a></li>
+    </ul></div>
+    <div><h5>Studio</h5><ul>
+      <li><a href="#bench">Potting Bench builder</a></li><li><a href="#care">Care guides</a></li><li><a href="#craft">Our craft</a></li>
+      <li><a href="#reviews">Reviews</a></li><li><a href="#journal">Journal</a></li><li><a href="#diwali">Diwali gifting</a></li>
+    </ul></div>
+    <div><h5>Visit &amp; follow</h5>
+      <div class="f-hours" style="margin-bottom:6px">
+        <div><span>Address</span><b>Plot 42, Sushant Lok,<br>Gurgaon, Haryana 122002</b></div>
+        <div><span>Phone / WhatsApp</span><b>+91 90506 07294</b></div>
+        <div><span>Email</span><b>hello@potandplants.in</b></div>
+      </div>
+      <div class="pay-row"><span class="pay">UPI</span><span class="pay">GPay</span><span class="pay">PhonePe</span><span class="pay">Paytm</span><span class="pay">Cards</span><span class="pay">COD</span></div>
+    </div>
+  </div>
+  <div class="wrap f-bottom"><span>© 2026 Holistic Facilities Pvt. Ltd. · MSME UDYAM-HR-15-0039302 · Grown with care in Haryana.</span><span>Made with clay &amp; chlorophyll <b>✳</b> Gurgaon, India</span></div>
+</footer>
+
+<!-- CART -->
+<div id="overlay"></div>
+<aside id="cart" aria-label="Shopping cart">
+  <div class="cart-head"><h3>Your cart</h3><button class="icon-btn" id="cartClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="cart-ship"><span id="shipMsg">Free shipping on orders over ₹999</span><div class="ship-bar"><i id="shipBar"></i></div></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cf-line"><span>Subtotal</span><span id="cfSub">₹0</span></div>
+    <div class="cf-line"><span>Shipping</span><span id="cfShip">—</span></div>
+    <div class="cf-total"><span style="font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#77857a">Total</span><b id="cfTotal">₹0</b></div>
+    <button class="btn btn-terra" id="checkout">Checkout on WhatsApp <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+    <p class="cf-note">UPI · Cards · COD at checkout · 7-day Plant Promise on every order</p>
+  </div>
+</aside>
+
+<div id="toasts"></div>
+<a class="wa-float" href="https://wa.me/919050607294?text=Hi%20POT%20%26%20PLANTS!%20I%20need%20help%20choosing%20a%20plant." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.3c1.9 1 4.1 1.6 6.4 1.6 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm6.4 16.9c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.4-1.5-5.6-4.9-5.8-5.1-.2-.2-1.4-1.8-1.4-3.5s.9-2.5 1.2-2.8c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6.3.7 1 2.4 1.1 2.6.1.2.2.4 0 .7-.1.2-.2.4-.4.6l-.6.7c-.2.2-.4.4-.2.8.2.3 1 1.6 2.1 2.6 1.4 1.3 2.6 1.7 3 1.9.4.2.6.1.8-.1.2-.2 1-1.1 1.2-1.5.3-.4.5-.3.9-.2.4.1 2.4 1.1 2.8 1.3.4.2.7.3.8.5.1.2.1 1-.3 1.8Z"/></svg></a>
+<button id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){'use strict';
+const $=(s,c)=>(c||document).querySelector(s), $$=(s,c)=>[...(c||document).querySelectorAll(s)];
+const AMZ_TAG='potanplants-21'; /* replace with real associates tag when available */
+const INR=n=>'₹'+n.toLocaleString('en-IN');
+/* ---------- preloader ---------- */
+window.addEventListener('load',()=>setTimeout(()=>$('#preloader').classList.add('done'),500));
+setTimeout(()=>$('#preloader').classList.add('done'),3200);
+/* ---------- announce rotator ---------- */
+const ann=$$('#announce span');let ai=0;
+setInterval(()=>{ann[ai].classList.remove('on');ai=(ai+1)%ann.length;ann[ai].classList.add('on');},4000);
+/* ---------- header ---------- */
+const header=$('#header');
+addEventListener('scroll',()=>{header.classList.toggle('scrolled',scrollY>30);$('#toTop').classList.toggle('show',scrollY>700);
+  const bg=$('#dwBg');if(bg){const r=$('#diwali').getBoundingClientRect();bg.style.transform=`scale(1.12) translateY(${r.top*-0.06}px)`;}},{passive:true});
+$('#toTop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+/* mega */
+const mega=$('#mega'),shopBtn=$('#shopBtn');
+shopBtn.onclick=e=>{e.stopPropagation();mega.classList.toggle('open');};
+document.addEventListener('click',e=>{if(!mega.contains(e.target)&&e.target!==shopBtn)mega.classList.remove('open');});
+/* mobile menu */
+const mMenu=$('#mMenu');
+$('#burger').onclick=()=>mMenu.classList.add('open');
+$('#mmClose').onclick=()=>mMenu.classList.remove('open');
+$$('[data-mm]').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open'));
+/* search */
+const sOv=$('#searchOv');
+$('#searchBtn').onclick=()=>{sOv.classList.add('open');setTimeout(()=>$('#searchInput').focus(),200);};
+sOv.onclick=e=>{if(e.target===sOv)sOv.classList.remove('open');};
+$('#searchForm').onsubmit=e=>{e.preventDefault();const q=$('#searchInput').value.trim();sOv.classList.remove('open');
+  state.query=q.toLowerCase();state.filter='all';syncChips();renderProducts();
+  $('#shop').scrollIntoView({behavior:'smooth'});toast('🔎 Showing results for “'+(q||'everything')+'”');};
+/* ---------- data ---------- */
+const IMG={monstera:'01E652778-BACF-4666-94B3-0E145F9C74A62870',pothos:'21E652778-BACF-4666-94B3-0E145F9C74A61664',snake:'01E652778-BACF-4666-94B3-0E145F9C74A66321',peace:'81E652778-BACF-4666-94B3-0E145F9C74A67426',fig:'01E652778-BACF-4666-94B3-0E145F9C74A63317',tulsi:'31E652778-BACF-4666-94B3-0E145F9C74A65342',mari:'21E652778-BACF-4666-94B3-0E145F9C74A61450',rose:'21E652778-BACF-4666-94B3-0E145F9C74A64418',lemon:'21E652778-BACF-4666-94B3-0E145F9C74A64561',bonsai:'01E652778-BACF-4666-94B3-0E145F9C74A62482',succ:'41E652778-BACF-4666-94B3-0E145F9C74A66389',mint:'11E652778-BACF-4666-94B3-0E145F9C74A61569',albo:'81E652778-BACF-4666-94B3-0E145F9C74A61917',terra:'51E652778-BACF-4666-94B3-0E145F9C74A65540',glazed:'51E652778-BACF-4666-94B3-0E145F9C74A62428',herbs:'31E652778-BACF-4666-94B3-0E145F9C74A68700',rosePink:'31E652778-BACF-4666-94B3-0E145F9C74A66680',fruit:'51E652778-BACF-4666-94B3-0E145F9C74A68091',succGrid:'21E652778-BACF-4666-94B3-0E145F9C74A68987',bonsaiS:'21E652778-BACF-4666-94B3-0E145F9C74A69196',pots:'21E652778-BACF-4666-94B3-0E145F9C74A65896',water:'51E652778-BACF-4666-94B3-0E145F9C74A65485'};
+const u=id=>`https://image.qwenlm.ai/public_source/dcbe263e-83ed-4c39-8e5b-922bf8254bb5/${id}.png`;
+const CATS=[
+ {id:'indoor',n:'Indoor Plants',img:IMG.monstera,c:'120+ varieties',subs:['Air-purifying','Low-light','Pet-friendly','Flowering']},
+ {id:'vastu',n:'Vastu & Auspicious',img:IMG.pothos,c:'Prosperity picks',subs:['Money plant','Tulsi','Lucky bamboo','Jade']},
+ {id:'outdoor',n:'Outdoor & Flowering',img:IMG.rosePink,c:'Balcony to terrace',subs:['Marigold','Rose','Hibiscus','Mogra jasmine','Bougainvillea']},
+ {id:'fruit',n:'Fruit Plants',img:IMG.fruit,c:'Grafted & dwarf',subs:['Mango','Lemon & citrus','Guava','Pomegranate']},
+ {id:'herbs',n:'Herbs & Kitchen',img:IMG.mint,c:'Cook from your sill',subs:['Mint','Coriander','Curry leaf','Lemongrass']},
+ {id:'succulents',n:'Succulents & Cacti',img:IMG.succGrid,c:'Desktop darlings',subs:['Echeveria','Haworthia','Cacti','Aloe']},
+ {id:'bonsai',n:'Bonsai & Rare',img:IMG.bonsaiS,c:'Collector grade',subs:['Ficus bonsai','Jade bonsai','Variegated','Collector aroids']},
+ {id:'pots',n:'Pots & Planters',img:IMG.pots,c:'Studio-thrown',subs:['Terracotta','Glazed ceramic','Hanging','Self-watering','Grow bags']},
+ {id:'care',n:'Seeds, Soil & Care',img:IMG.water,c:'Everything else',subs:['Seeds & bulbs','Potting mix','Vermicompost','Neem oil','Tools']}];
+const PRODUCTS=[{"id":1,"n":"Black Plastic Flower Pot 6 Inch Set of 3","cat":"pots","cl":"Pots & Planters · Plastic Pots","p":179,"m":249,"r":4.7,"rv":"380","b":"","bt":"","img":"pot_pp_g3set_1","sku":"PP-G3SET-BLK"},{"id":2,"n":"Black Plastic Flower Pot 1 Gallon","cat":"pots","cl":"Pots & Planters · Plastic Pots","p":49,"m":79,"r":4.7,"rv":"331","b":"","bt":"","img":"pot_pp_g1_1","sku":"PP-G1-BLK"},{"id":3,"n":"Black Plastic Flower Pot 2 Gallon","cat":"pots","cl":"Pots & Planters · Plastic Pots","p":69,"m":99,"r":4.7,"rv":"331","b":"","bt":"","img":"pot_pp_g2_1","sku":"PP-G2-BLK"},{"id":4,"n":"Black Plastic Flower Pot 5 Gallon","cat":"pots","cl":"Pots & Planters · Plastic Pots","p":99,"m":149,"r":4.7,"rv":"331","b":"","bt":"","img":"pot_pp_g5_1","sku":"PP-G5-BLK"},{"id":5,"n":"Red Clay Terracotta Pot 6 Inch","cat":"pots","cl":"Pots & Planters · Clay Pots","p":89,"m":129,"r":4.7,"rv":"310","b":"","bt":"","img":"pot_clay_6_1","sku":"CL-S6"},{"id":6,"n":"Cream White Ceramic Pot Set of 2","cat":"pots","cl":"Pots & Planters · Ceramic Pots","p":199,"m":299,"r":4.7,"rv":"324","b":"","bt":"","img":"pot_ceramic_wht_1","sku":"CW-SET2-WHT"},{"id":7,"n":"Hanging Planter Set of 3 with Rope","cat":"pots","cl":"Pots & Planters · Hanging Pots","p":249,"m":349,"r":4.7,"rv":"338","b":"","bt":"","img":"pot_hanging_set_1","sku":"HG-SET3"},{"id":8,"n":"Self Watering Pot Small","cat":"pots","cl":"Pots & Planters · Self Watering","p":149,"m":199,"r":4.7,"rv":"261","b":"","bt":"","img":"pot_selfwater_1","sku":"AW-SM"},{"id":9,"n":"Decorative Ceramic Pot Large","cat":"pots","cl":"Pots & Planters · Decorative Pots","p":329,"m":449,"r":4.7,"rv":"296","b":"","bt":"","img":"pot_decorative_1","sku":"DEC-LG"},{"id":10,"n":"Grow Bag Set of 5","cat":"pots","cl":"Pots & Planters · Grow Bags","p":129,"m":199,"r":4.7,"rv":"219","b":"","bt":"","img":"growbag_set_1","sku":"GB-SET5"},{"id":11,"n":"Money Plant Green 2ft","cat":"indoor","cl":"Live Plants · Indoor Leafy","p":129,"m":199,"r":4.7,"rv":"247","b":"Bestseller","bt":"hot","img":"plant_money_1","sku":"PLT-MNY-GRN-2"},{"id":12,"n":"Money Plant Variegated 1.5ft","cat":"indoor","cl":"Live Plants · Indoor Leafy","p":199,"m":299,"r":4.7,"rv":"296","b":"Bestseller","bt":"hot","img":"plant_money_var_1","sku":"PLT-MNY-VAR-15"},{"id":13,"n":"Snake Plant Large","cat":"indoor","cl":"Live Plants · Indoor Leafy","p":199,"m":299,"r":4.7,"rv":"219","b":"","bt":"","img":"plant_snake_1","sku":"PLT-SNA-LG"},{"id":14,"n":"Monstera Deliciosa 1ft","cat":"indoor","cl":"Live Plants · Indoor Leafy","p":399,"m":599,"r":4.7,"rv":"254","b":"","bt":"","img":"plant_monstera_1","sku":"PLT-MON-1"},{"id":15,"n":"Peace Lily Medium","cat":"indoor","cl":"Live Plants · Indoor Leafy","p":179,"m":249,"r":4.7,"rv":"219","b":"","bt":"","img":"plant_peace_1","sku":"PLT-PEACE-M"},{"id":16,"n":"Anthurium Pink 12 inch","cat":"outdoor","cl":"Live Plants · Indoor Flowering","p":249,"m":349,"r":4.7,"rv":"254","b":"","bt":"","img":"plant_anthurium_1","sku":"PLT-ANU-PNK"},{"id":17,"n":"Hibiscus Plant 2ft","cat":"outdoor","cl":"Live Plants · Indoor Flowering","p":179,"m":249,"r":4.7,"rv":"226","b":"","bt":"","img":"plant_hibiscus_1","sku":"PLT-HIB-RED"},{"id":18,"n":"Jade Plant Medium","cat":"indoor","cl":"Live Plants · Indoor Leafy","p":149,"m":199,"r":4.7,"rv":"219","b":"Low care","bt":"rare","img":"plant_jade_1","sku":"PLT-JADE-M"},{"id":19,"n":"Aloe Vera Large","cat":"vastu","cl":"Live Plants · Medicinal","p":129,"m":179,"r":4.7,"rv":"205","b":"","bt":"","img":"plant_aloe_1","sku":"PLT-ALO-LG"},{"id":20,"n":"Tulsi Plant Holy Basil","cat":"vastu","cl":"Live Plants · Medicinal","p":69,"m":99,"r":4.7,"rv":"254","b":"Ayurvedic","bt":"vastu","img":"plant_tulsi_1","sku":"PLT-TULSI"},{"id":21,"n":"Mint Plant Fresh","cat":"indoor","cl":"Live Plants · Herbs","p":49,"m":79,"r":4.7,"rv":"212","b":"","bt":"","img":"plant_mint_1","sku":"PLT-MINT"},{"id":22,"n":"Rosemary Plant","cat":"indoor","cl":"Live Plants · Herbs","p":59,"m":89,"r":4.7,"rv":"198","b":"","bt":"","img":"plant_rosemary_1","sku":"PLT-ROM"},{"id":23,"n":"Basil Sweet Plant","cat":"indoor","cl":"Live Plants · Herbs","p":49,"m":79,"r":4.7,"rv":"219","b":"","bt":"","img":"plant_basil_1","sku":"PLT-BAS"},{"id":24,"n":"Lemon Tree Dwarf","cat":"fruit","cl":"Live Plants · Fruit Mini","p":449,"m":599,"r":4.7,"rv":"212","b":"","bt":"","img":"plant_lemon_1","sku":"PLT-LMN-DW"},{"id":25,"n":"Succulent Mix 6 Pack","cat":"succulents","cl":"Live Plants · Succulents","p":199,"m":299,"r":4.7,"rv":"240","b":"Low care","bt":"rare","img":"plant_succulent_6_1","sku":"PLT-SUC-6"},{"id":26,"n":"Cactus Mix 5 Pack","cat":"succulents","cl":"Live Plants · Succulents","p":169,"m":249,"r":4.7,"rv":"219","b":"","bt":"","img":"plant_cactus_5_1","sku":"PLT-CAT-5"},{"id":27,"n":"Bonsai Ficus Mini","cat":"bonsai","cl":"Live Plants · Bonsai","p":649,"m":899,"r":4.7,"rv":"219","b":"","bt":"","img":"plant_bonsai_1","sku":"PLT-BON-FIC"},{"id":28,"n":"Bamboo Palm Indoor","cat":"indoor","cl":"Live Plants · Indoor Leafy","p":299,"m":399,"r":4.7,"rv":"226","b":"","bt":"","img":"plant_bamboo_1","sku":"PLT-BAM-PM"},{"id":29,"n":"Dracaena Compacta","cat":"indoor","cl":"Live Plants · Indoor Leafy","p":179,"m":249,"r":4.7,"rv":"219","b":"","bt":"","img":"plant_dracaena_1","sku":"PLT-DRA-COM"},{"id":30,"n":"Spider Plant Large","cat":"indoor","cl":"Live Plants · Indoor Leafy","p":129,"m":179,"r":4.7,"rv":"226","b":"","bt":"","img":"plant_spider_1","sku":"PLT-SPD-LG"},{"id":31,"n":"Neem Cake Powder 1kg","cat":"care","cl":"Soil & Fertilizer · Neem Cake","p":99,"m":149,"r":4.7,"rv":"240","b":"","bt":"","img":"soil_neem_1","sku":"SOL-NEEM-1K"},{"id":32,"n":"Vermicompost 5kg","cat":"care","cl":"Soil & Fertilizer · Vermicompost 5kg","p":129,"m":179,"r":4.7,"rv":"212","b":"","bt":"","img":"soil_vermi_5kg_1","sku":"SOL-VER-5KG"},{"id":33,"n":"Vermicompost 10kg","cat":"care","cl":"Soil & Fertilizer · Vermicompost 10kg","p":199,"m":299,"r":4.7,"rv":"219","b":"","bt":"","img":"soil_vermi_10kg_1","sku":"SOL-VER-10KG"},{"id":34,"n":"Potting Mix 20L","cat":"care","cl":"Soil & Fertilizer · Potting Mix","p":89,"m":129,"r":4.7,"rv":"205","b":"","bt":"","img":"soil_potting_1","sku":"SOL-POT-20L"},{"id":35,"n":"Cocopeat Blocks 10pcs","cat":"care","cl":"Soil & Fertilizer · Coco Peat","p":69,"m":99,"r":4.7,"rv":"247","b":"","bt":"","img":"soil_coco_1","sku":"SOL-COC-10"},{"id":36,"n":"Perlite 5L","cat":"care","cl":"Soil & Fertilizer · Perlite","p":49,"m":69,"r":4.7,"rv":"170","b":"","bt":"","img":"soil_perlite_1","sku":"SOL-PEL-5L"},{"id":37,"n":"Vermiculite 5L","cat":"care","cl":"Soil & Fertilizer · Vermiculite","p":49,"m":69,"r":4.7,"rv":"198","b":"","bt":"","img":"soil_verm_1","sku":"SOL-VER-5L"},{"id":38,"n":"Liquid Fertilizer 500ml","cat":"care","cl":"Soil & Fertilizer · Liquid Fertilizer","p":99,"m":149,"r":4.7,"rv":"261","b":"","bt":"","img":"fertilizer_liquid_1","sku":"SOL-LIQ-500"},{"id":39,"n":"Slow Release Fertilizer 1kg","cat":"care","cl":"Soil & Fertilizer · Slow Release","p":139,"m":199,"r":4.7,"rv":"289","b":"","bt":"","img":"fertilizer_slow_1","sku":"SOL-SLR-1K"},{"id":40,"n":"Garden Tool Set 5pcs","cat":"tools","cl":"Gardening Tools · Tool Sets","p":279,"m":399,"r":4.7,"rv":"240","b":"Essential","bt":"","img":"tool_set5_1","sku":"TL-SET5"},{"id":41,"n":"Pruning Shears Professional","cat":"tools","cl":"Gardening Tools · Pruning Shears","p":139,"m":199,"r":4.7,"rv":"289","b":"Essential","bt":"","img":"tool_pruner_1","sku":"TL-PRU-PRO"},{"id":42,"n":"Garden Gloves Pair","cat":"tools","cl":"Gardening Tools · Gloves","p":59,"m":89,"r":4.7,"rv":"226","b":"Essential","bt":"","img":"glove_garden_1","sku":"TL-GLV-LG"},{"id":43,"n":"Sprayer 2 Liter","cat":"tools","cl":"Gardening Tools · Sprayers","p":129,"m":179,"r":4.7,"rv":"205","b":"Essential","bt":"","img":"sprayer_2l_1","sku":"TL-SPR-2L"},{"id":44,"n":"Watering Can 5L","cat":"tools","cl":"Gardening Tools · Watering Cans","p":199,"m":299,"r":4.7,"rv":"205","b":"Essential","bt":"","img":"watering_can_5l_1","sku":"TL-WC-5L"},{"id":45,"n":"Kneeling Pad","cat":"tools","cl":"Gardening Tools · Kneeling Pads","p":99,"m":149,"r":4.7,"rv":"184","b":"Essential","bt":"","img":"kneel_pad_1","sku":"TL-KNEEL"},{"id":46,"n":"Drip Irrigation Kit 100 Plants","cat":"tools","cl":"Agricultural Equipment · Drip Irrigation","p":899,"m":1299,"r":4.7,"rv":"310","b":"Essential","bt":"","img":"equip_drip_100_1","sku":"AG-DRP-100"},{"id":47,"n":"Oscillating Sprinkler","cat":"tools","cl":"Agricultural Equipment · Sprinklers","p":279,"m":399,"r":4.7,"rv":"247","b":"Essential","bt":"","img":"sprinkler_osc_1","sku":"AG-SPR-OSC"},{"id":48,"n":"Garden Hose 50ft","cat":"tools","cl":"Agricultural Equipment · Garden Hoses","p":399,"m":599,"r":4.7,"rv":"212","b":"Essential","bt":"","img":"hose_50ft_1","sku":"AG-HOSE-50"},{"id":49,"n":"Solar Garden Lights 10 Pack","cat":"tools","cl":"Agricultural Equipment · Garden Lighting","p":349,"m":499,"r":4.7,"rv":"289","b":"Essential","bt":"","img":"solar_light_1","sku":"AG-SOL-10"},{"id":50,"n":"Plant Support Stakes 20pcs","cat":"tools","cl":"Agricultural Equipment · Plant Supports","p":129,"m":199,"r":4.7,"rv":"282","b":"Essential","bt":"","img":"stake_bamboo_1","sku":"AG-STK-20"},{"id":51,"n":"Fungicide Powder 100g","cat":"care","cl":"Plant Medicines · Fungicides","p":89,"m":129,"r":4.7,"rv":"247","b":"","bt":"","img":"med_fungicide_1","sku":"MED-FNG-100"},{"id":52,"n":"Insecticide Liquid 500ml","cat":"care","cl":"Plant Medicines · Insecticides","p":139,"m":199,"r":4.7,"rv":"268","b":"","bt":"","img":"med_insect_1","sku":"MED-INSE-500"},{"id":53,"n":"Root Booster Liquid 250ml","cat":"care","cl":"Plant Medicines · Root Booster","p":99,"m":149,"r":4.7,"rv":"275","b":"","bt":"","img":"med_root_1","sku":"MED-RT-250"},{"id":54,"n":"Neem Oil Cosmetic 500ml","cat":"care","cl":"Plant Medicines · Bio Pesticides","p":119,"m":179,"r":4.7,"rv":"261","b":"","bt":"","img":"med_neem_1","sku":"MED-NEEM-500"},{"id":55,"n":"Soil pH Test Kit","cat":"care","cl":"Plant Medicines · pH Tester","p":179,"m":249,"r":4.7,"rv":"212","b":"","bt":"","img":"ph_tester_1","sku":"MED-PH-TEST"},{"id":56,"n":"Plant Ties 100pcs","cat":"access","cl":"Accessories · Plant Ties","p":49,"m":79,"r":4.7,"rv":"219","b":"","bt":"","img":"tie_plant_1","sku":"ACC-TIE-100"},{"id":57,"n":"Label Stakes 50pcs","cat":"access","cl":"Accessories · Plant Labels","p":39,"m":59,"r":4.7,"rv":"226","b":"","bt":"","img":"label_stake_1","sku":"ACC-LBL-50"},{"id":58,"n":"Weed Barrier Fabric 2mx10m","cat":"access","cl":"Accessories · Garden Fabric","p":199,"m":299,"r":4.7,"rv":"282","b":"","bt":"","img":"weed_barrier_1","sku":"ACC-FAB-20"},{"id":59,"n":"Mulch Bark Chips 5L","cat":"access","cl":"Accessories · Mulch","p":89,"m":129,"r":4.7,"rv":"233","b":"","bt":"","img":"mulch_bark_1","sku":"ACC-MUL-5L"}];
+const REVIEWS=[
+ {n:'Ananya Sharma',c:'Gurgaon',t:'My Monstera arrived in 4 days packed like a birthday gift — moss pole, care card in Hindi and English, even a handwritten note. It pushed out a new leaf in week two. I\'ve ordered twice since.',p:'Monstera deliciosa',a:'a1'},
+ {n:'Rohan Mehta',c:'Mumbai',t:'I\'ve killed every plant I\'ve ever bought. The snake plant + terracotta pairing from the Potting Bench is the first one alive after six months. The watering calculator actually works.',p:'Studio Pairing',a:'a2'},
+ {n:'Priya Nair',c:'Kochi',t:'Peace lily bloomed within a month of arriving. Monsoon humidity suits it, and their care note told me exactly how to adjust watering for July. Thoughtful brand.',p:'Peace Lily',a:'a3'},
+ {n:'Vikram Singh',c:'Jaipur',t:'Bought the Ficus Ginseng bonsai for my father\'s 70th. The root structure is genuinely collector-grade and the pot is well-rooted, not forced. He talks to it daily now.',p:'Ficus Ginseng Bonsai',a:'a1'},
+ {n:'Sneha Kulkarni',c:'Pune',t:'Ordered 40 Diwali boxes for my team. Each arrived alive, labelled with the recipient\'s name, with a hand-written card. Zero breakages across 4 cities. Unreal logistics.',p:'Diwali Box (corporate)',a:'a2'},
+ {n:'Arjun Reddy',c:'Hyderabad',t:'Went for the Amphy? No — the terracotta planter sold me. Old-school pot, new-school service. In 36 hours it was on my desk, exactly as it looked on the site.',p:'Terracotta Pot 6 Inch',a:'a3'},
+ {n:'Meera Iyer',c:'Chennai',t:'Tulsi in hand-thrown terracotta, exactly like my grandmother\'s courtyard. The pot breathes — soil dries perfectly even in Chennai humidity. Nostalgia, delivered.',p:'Rama Tulsi',a:'a1'}];
+/* ---------- render categories ---------- */
+$('#catGrid').innerHTML=CATS.map((c,i)=>`
+ <article class="cat-card" data-reveal style="--d:${i*0.06}s">
+   <img src="${u(c.img)}" alt="${c.n}" loading="lazy">
+   <div class="cat-body"><span class="cnt">${c.c}</span><h3>${c.n}</h3>
+     <div class="cat-subs">${c.subs.map(s=>`<button data-goto="${c.id==='care'?'herbs':c.id}">${s}</button>`).join('')}</div>
+   </div></article>`).join('');
+/* ---------- shop ---------- */
+const state={filter:'all',query:''};
+const FILTERS=[['all','All'],['pots','Pots'],['indoor','Indoor'],['vastu','Vastu'],['outdoor','Flowering'],['fruit','Fruit'],['herbs','Herbs'],['succulents','Succulents'],['bonsai','Bonsai & Rare'],['care','Soil & Care'],['tools','Tools & Equipment'],['access','Accessories']];
+$('#chips').innerHTML=FILTERS.map(f=>`<button class="chip${f[0]==='all'?' on':''}" data-f="${f[0]}">${f[1]}</button>`).join('');
+function syncChips(){$$('#chips .chip').forEach(c=>c.classList.toggle('on',c.dataset.f===state.filter));}
+function stars(r){const f=Math.round(r);return '★'.repeat(f)+'☆'.repeat(5-f);}
+function renderProducts(){
+  const list=PRODUCTS.filter(p=>(state.filter==='all'||p.cat===state.filter)&&(!state.query||p.n.toLowerCase().includes(state.query)||p.cl.toLowerCase().includes(state.query)));
+  $('#pGrid').innerHTML=list.length?list.map((p,i)=>`
+   <article class="p-card tilt" data-reveal style="--d:${(i%4)*0.07}s">
+     <div class="p-media"><img src="${p.img?u(p.img):''}" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,var(--mint),var(--sage))'" alt="${p.n}" loading="lazy">
+       ${p.b?`<span class="badge ${p.bt}">${p.b}</span>`:''}
+       <button class="heart" data-wish aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.7-9.4-9A5.4 5.4 0 0 1 12 6.6 5.4 5.4 0 0 1 21.4 11c-1.9 4.3-9.4 9-9.4 9Z"/></svg></button>
+       <div class="quick" style="display:grid;grid-template-columns:1fr auto;gap:6px">
+        <button data-add="${p.id}">Add · ${INR(p.p)}</button>
+        <button data-amz="${p.id}" title="Buy on Amazon" style="background:var(--marigold);color:var(--deep);padding:12px;font-weight:800;border-radius:var(--r-s)">a</button>
+      </div>
+     </div>
+     <div class="p-info"><span class="p-cat">${p.cl}</span><h4>${p.n}</h4>
+       <div class="p-rate"><span class="st">${stars(p.r)}</span> ${p.r} · ${p.rv} reviews</div>
+       <div class="p-price"><b>${INR(p.p)}</b><s>${INR(p.m)}</s><span class="off">${Math.round((1-p.p/p.m)*100)}% off</span></div>
+     </div></article>`).join('')
+   :`<p style="grid-column:1/-1;padding:40px;text-align:center;color:#77857a">No plants match that search — try “monstera”, “tulsi” or “bonsai”. 🌱</p>`;
+  observeReveals();
+}
+$('#chips').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;state.filter=c.dataset.f;state.query='';syncChips();renderProducts();});
+renderProducts();
+observeReveals();
+document.addEventListener('click',e=>{const g=e.target.closest('[data-goto]');if(!g)return;e.preventDefault();
+  state.filter=g.dataset.goto;state.query='';syncChips();renderProducts();mega.classList.remove('open');mMenu.classList.remove('open');
+  $('#shop').scrollIntoView({behavior:'smooth'});});
+/* ---------- cart ---------- */
+let cart=[];
+const cartEl=$('#cart'),overlay=$('#overlay');
+const openCart=v=>{cartEl.classList.toggle('open',v);overlay.classList.toggle('open',v);};
+$('#cartBtn').onclick=()=>openCart(true);$('#cartClose').onclick=()=>openCart(false);overlay.onclick=()=>{openCart(false);};
+function cartAdd(item,srcEl){
+  const ex=cart.find(c=>c.n===item.n);ex?ex.q++:cart.push({...item,q:1});
+  renderCart();toast('🌿 '+item.n+' added to cart');
+  if(srcEl){const d=document.createElement('div');d.className='fly';const a=srcEl.getBoundingClientRect(),b=$('#cartBtn').getBoundingClientRect();
+    d.style.left=a.left+a.width/2+'px';d.style.top=a.top+a.height/2+'px';document.body.appendChild(d);
+    requestAnimationFrame(()=>{d.style.transition='all .8s cubic-bezier(.5,-0.2,.7,1)';d.style.left=b.left+b.width/2+'px';d.style.top=b.top+b.height/2+'px';d.style.transform='scale(.3)';d.style.opacity='.2';});
+    setTimeout(()=>{d.remove();const pip=$('#cartPip');pip.classList.remove('bump');void pip.offsetWidth;pip.classList.add('bump');},820);}
+}
+function renderCart(){
+  const n=cart.reduce((s,c)=>s+c.q,0),sub=cart.reduce((s,c)=>s+c.q*c.p,0);
+  const pip=$('#cartPip');pip.textContent=n;pip.classList.toggle('show',n>0);
+  $('#cartItems').innerHTML=cart.length?cart.map((c,i)=>`
+    <div class="ci"><img src="${c.img||u(IMG.monstera)}" alt=""><div><b>${c.n}</b><span>${c.meta||'Live plant · potted'}</span>
+      <div class="qty"><button data-q="-1" data-i="${i}">−</button><span>${c.q}</span><button data-q="1" data-i="${i}">+</button></div></div>
+      <div class="ci-r"><b>${INR(c.p*c.q)}</b><br><button data-rm="${i}">remove</button></div></div>`).join('')
+    :`<div class="cart-empty"><span class="serif">Your cart is still a seed.</span>Add a plant, a pot, or build a pairing on the Potting Bench.</div>`;
+  const ship=sub>=999||sub===0?0:(sub?79:0);
+  $('#cfSub').textContent=INR(sub);$('#cfShip').textContent=sub===0?'—':(ship?INR(ship):'FREE ');
+  $('#cfTotal').textContent=INR(sub+ship);
+  $('#shipMsg').innerHTML=sub>=999?'🎉 You\'ve unlocked <b>FREE shipping</b>!':`Add <b>${INR(999-sub)}</b> more for free shipping`;
+  $('#shipBar').style.width=Math.min(100,sub/999*100)+'%';
+}
+$('#cartItems').addEventListener('click',e=>{
+  const q=e.target.closest('[data-q]'),rm=e.target.closest('[data-rm]');
+  if(q){const i=+q.dataset.i;cart[i].q+=+q.dataset.q;if(cart[i].q<1)cart.splice(i,1);renderCart();}
+  if(rm){cart.splice(+rm.dataset.rm,1);renderCart();}});
+document.addEventListener('click',e=>{
+  const add=e.target.closest('[data-add]');if(add){const p=PRODUCTS.find(x=>x.id==add.dataset.add);cartAdd({n:p.n,p:p.p,img:p.img?u(p.img):'',meta:p.cl},add);return;}
+  const amz=e.target.closest('[data-amz]');if(amz){const p=PRODUCTS.find(x=>x.id==amz.dataset.amz);
+    window.open('https://www.amazon.in/s?k='+encodeURIComponent('POT & PLANTS '+p.n)+'&tag='+AMZ_TAG,'_blank');
+    toast('Opening '+p.n+' on Amazon');return;}
+  const w=e.target.closest('[data-wish]');if(w){w.classList.toggle('on');const n=$$('.heart.on').length;const pip=$('#wishPip');pip.textContent=n;pip.classList.toggle('show',n>0);toast(w.classList.contains('on')?'❤️ Saved to wishlist':'Removed from wishlist');return;}
+  if(e.target.closest('[data-add3d]')){cartAdd({n:'Red Clay Terracotta Pot 6',p:89,img:u(IMG.terra),meta:'Combo set'},e.target.closest('button'));return;}
+  if(e.target.closest('[data-addbox]')){cartAdd({n:'The Diwali Box',p:1899,img:u(IMG.mari),meta:'Festival combo · gift card included'},e.target.closest('button'));return;}
+});
+$('#addPairing').onclick=e=>{cartAdd({n:'Combo: '+bench.pot+' + '+bench.plant,p:benchTotal(),img:u(IMG.monstera),meta:'Glaze: '+bench.glz},e.currentTarget);};
+$('#checkout').onclick=()=>{
+  if(!cart.length)return toast('🛒 Your cart is empty');
+  const msg='Hi POT %26 PLANTS! I%27d like to order:%0A'+cart.map(c=>`• ${c.n} x${c.q} — ${INR(c.p*c.q)}`).join('%0A')+'%0ATotal: '+INR(cart.reduce((s,c)=>s+c.q*c.p,0));
+  window.open('https://wa.me/919050607294?text='+msg,'_blank');toast('📲 Opening WhatsApp checkout…');};
+/* ---------- bench ---------- */
+const bench={pot:'Red Clay Terracotta Pot 6',potP:89,glz:'Gift wrap',glzP:0,plant:'Money Plant 2ft',plantP:129};
+function benchTotal(){return bench.potP+bench.glzP+bench.plantP;}
+function benchRender(){
+  $('#sumPot').textContent=bench.pot;$('#sumPotP').textContent=INR(bench.potP);
+  $('#sumGlz').textContent=''+bench.glz;$('#sumGlzP').textContent=bench.glzP?INR(bench.glzP):'incl.';
+  $('#sumPlant').textContent=bench.plant;$('#sumPlantP').textContent=INR(bench.plantP);
+  $('#sumTotal').textContent=INR(benchTotal());}
+$('#bpPot').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;$$('#bpPot .opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');bench.pot=b.dataset.name;bench.potP=+b.dataset.price;benchRender();});
+$('#bpPlant').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;$$('#bpPlant .opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');bench.plant=b.dataset.name;bench.plantP=+b.dataset.price;benchRender();});
+$('#bpGlz').addEventListener('click',e=>{const b=e.target.closest('.glz-opt');if(!b)return;$$('#bpGlz .glz-opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');bench.glz=b.dataset.name;bench.glzP=+b.dataset.price;benchRender();});
+benchRender();
+/* ---------- care tabs + calc ---------- */
+$('#careTabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(!t)return;
+  $$('#careTabs .tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');
+  $$('.tab-panel').forEach(p=>p.classList.toggle('on',p.dataset.p===t.dataset.t));});
+const calc=()=>{const base=+$('#cPlant').value,d=+$('#cDia').value,
+  lf=+$('#cLight .on').dataset.f,sf=+$('#cSeason .on').dataset.f;
+  const days=Math.max(2,Math.round(base*(d/14)*lf*sf)),ml=Math.round(d*d*1.58/10)*10;
+  $('#cDiaV').textContent=d;$('#cDays').textContent=days+' days between waterings';
+  $('#cMl').textContent='≈ '+ml+' ml, poured slowly until it drains.';};
+$('#cPlant').onchange=calc;$('#cDia').oninput=calc;
+['#cLight','#cSeason'].forEach(s=>$(s).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$(s+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');calc();}));
+calc();
+/* ---------- countdown ---------- */
+const diwali=new Date('2026-11-08T00:00:00+05:30');
+setInterval(()=>{let s=Math.max(0,(diwali-Date.now())/1000|0);
+  $('#cdD').textContent=s/86400|0;$('#cdH').textContent=(s/3600|0)%24;$('#cdM').textContent=(s/60|0)%60;$('#cdS').textContent=s%60;},1000);
+/* ---------- reviews ---------- */
+$('#revTrack').innerHTML=REVIEWS.map((r,i)=>`
+ <article class="rev-card"><span class="st">★★★★★</span><span class="rev-tag">${r.p}</span><p>“${r.t}”</p>
+  <div class="rev-who"><span class="avatar ${r.a}">${r.n.split(' ').map(x=>x[0]).join('')}</span>
+  <div><b>${r.n}</b><span>${r.c} · Verified buyer</span></div></div>
+  <span class="verified">✔ Verified purchase</span></article>`).join('');
+let ri=0;const per=()=>innerWidth>1080?3:innerWidth>820?2:1;
+const revPages=()=>Math.max(1,REVIEWS.length-per()+1);
+$('#revDots').innerHTML=Array.from({length:revPages()},(_,i)=>`<i data-d="${i}"></i>`).join('');
+function revGo(i){ri=(i+revPages())%revPages();const card=$('#revTrack .rev-card').getBoundingClientRect().width+22;
+  $('#revTrack').style.transform=`translateX(${-ri*card}px)`;
+  $$('#revDots i').forEach((d,x)=>d.classList.toggle('on',x===ri));}
+$('#revNext').onclick=()=>revGo(ri+1);$('#revPrev').onclick=()=>revGo(ri-1);
+$('#revDots').onclick=e=>{const d=e.target.closest('[data-d]');if(d)revGo(+d.dataset.d);};
+setInterval(()=>revGo(ri+1),5200);revGo(0);addEventListener('resize',()=>revGo(ri));
+/* ---------- reveals + counters + bars ---------- */
+let io;
+function observeReveals(){
+  io=io||new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');
+    $$('[data-count]',en.target).concat?0:0;io.unobserve(en.target);}}),{threshold:.12});
+  $$('[data-reveal]:not(.in)').forEach(el=>io.observe(el));}
+observeReveals();
+const cio=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;cio.unobserve(en.target);
+  const t=+en.target.dataset.count,suf=en.target.dataset.suffix||'',st=performance.now();
+  const step=n=>{const k=Math.min(1,(n-st)/1600),e=1-Math.pow(1-k,3);
+    en.target.textContent=Math.round(t*e).toLocaleString('en-IN')+suf;if(k<1)requestAnimationFrame(step);};
+  requestAnimationFrame(step);}),{threshold:.6});
+$$('[data-count]').forEach(el=>cio.observe(el));
+const bio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){$$('u',en.target).forEach(x=>x.style.width=x.dataset.w);bio.unobserve(en.target);}}),{threshold:.4});
+bio.observe($('#revBars'));
+/* ---------- tilt ---------- */
+document.addEventListener('mousemove',e=>{const c=e.target.closest('.tilt');if(!c)return;
+  const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  c.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-6px)`;});
+document.addEventListener('mouseleave',e=>{const c=e.target.closest?.('.tilt');if(c)c.style.transform='';},true);
+document.addEventListener('mouseout',e=>{const c=e.target.closest('.tilt');if(c&&!c.contains(e.relatedTarget))c.style.transform='';});
+/* ---------- hero leaf particles ---------- */
+const cv=$('#leafCanvas'),cx=cv.getContext('2d');let P=[];
+function sizeCv(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;}
+sizeCv();addEventListener('resize',sizeCv);
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduced){for(let i=0;i<26;i++)P.push({x:Math.random()*cv.width,y:Math.random()*cv.height,s:4+Math.random()*9,v:.25+Math.random()*.6,w:Math.random()*6.28,r:Math.random()*6.28,vr:(Math.random()-.5)*.02,o:.12+Math.random()*.3});
+(function loop(){cx.clearRect(0,0,cv.width,cv.height);
+  P.forEach(p=>{p.y-=p.v;p.w+=.01;p.x+=Math.sin(p.w)*.5;p.r+=p.vr;if(p.y<-20){p.y=cv.height+20;p.x=Math.random()*cv.width;}
+    cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.globalAlpha=p.o;cx.fillStyle='#9ec9a8';
+    cx.beginPath();cx.moveTo(0,-p.s);cx.quadraticCurveTo(p.s*.9,0,0,p.s);cx.quadraticCurveTo(-p.s*.9,0,0,-p.s);cx.fill();cx.restore();});
+  requestAnimationFrame(loop);})();}
+/* ---------- marquee duplicate ---------- */
+$('#mqTrack').innerHTML+=$('#mqTrack').innerHTML;
+/* ---------- newsletter ---------- */
+$('#nlForm').onsubmit=e=>{e.preventDefault();toast('🌱 Welcome to the potting list! Check your inbox for 10% off.');e.target.reset();};
+/* ---------- toast ---------- */
+function toast(msg){const t=document.createElement('div');t.className='toast';t.innerHTML='<i>✳</i>'+msg;$('#toasts').appendChild(t);
+  setTimeout(()=>{t.classList.add('out');setTimeout(()=>t.remove(),400);},2600);}
+/* ---------- 3D pot studio ---------- */
+(function(){
+  const wrap=$('#potCanvas');
+  if(typeof THREE==='undefined'){wrap.style.display='none';$('#potFallback').style.display='grid';return;}
+  try{
+    const scene=new THREE.Scene();
+    const cam=new THREE.PerspectiveCamera(36,wrap.clientWidth/wrap.clientHeight,.1,100);cam.position.set(0,1.1,8.4);
+    const ren=new THREE.WebGLRenderer({antialias:true,alpha:true});
+    ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.setSize(wrap.clientWidth,wrap.clientHeight);wrap.appendChild(ren.domElement);
+    scene.add(new THREE.AmbientLight(0xffffff,.8));
+    const d1=new THREE.DirectionalLight(0xfff1dc,1.15);d1.position.set(4,7,5);scene.add(d1);
+    const d2=new THREE.DirectionalLight(0x9fc6ff,.45);d2.position.set(-5,3,-4);scene.add(d2);
+    const grp=new THREE.Group();scene.add(grp);
+    const prof=[[0,0],[1.45,0],[1.66,.3],[1.86,1.1],[2.0,2.0],[1.9,2.9],[1.55,3.5],[1.3,3.82],[1.46,4.02],[1.58,4.16],[1.44,4.24],[1.24,4.2],[1.14,4.0],[1.1,3.55]];
+    const geo=new THREE.LatheGeometry(prof.map(p=>new THREE.Vector2(p[0],p[1])),72);geo.translate(0,-2.1,0);
+    const mat=new THREE.MeshStandardMaterial({color:0xb4643c,roughness:.6,metalness:.05,side:THREE.DoubleSide});
+    grp.add(new THREE.Mesh(geo,mat));
+    const soil=new THREE.Mesh(new THREE.CylinderGeometry(1.12,1.12,.16,48),new THREE.MeshStandardMaterial({color:0x2b1d14,roughness:1}));
+    soil.position.y=1.98;grp.add(soil);
+    const leafMat=new THREE.MeshStandardMaterial({color:0x2f7a4d,roughness:.55,side:THREE.DoubleSide});
+    for(let i=0;i<6;i++){const a=i/6*Math.PI*2,st=new THREE.Mesh(new THREE.CylinderGeometry(.035,.05,1.5,8),new THREE.MeshStandardMaterial({color:0x3c8a58,roughness:.7}));
+      st.position.set(Math.cos(a)*.25,2.7,Math.sin(a)*.25);st.rotation.z=Math.cos(a)*.42;st.rotation.x=-Math.sin(a)*.42;grp.add(st);
+      const lf=new THREE.Mesh(new THREE.CircleGeometry(.62,24),leafMat);lf.scale.set(.8,1.25,1);
+      lf.position.set(Math.cos(a)*.85,3.5+Math.random()*.5,Math.sin(a)*.85);lf.rotation.y=-a;lf.rotation.x=-.5;grp.add(lf);}
+    let drag=false,px=0,vel=.005;
+    wrap.addEventListener('pointerdown',e=>{drag=true;px=e.clientX;});
+    addEventListener('pointerup',()=>drag=false);
+    addEventListener('pointermove',e=>{if(!drag)return;grp.rotation.y+=(e.clientX-px)*.008;px=e.clientX;});
+    (function spin(){if(!drag)grp.rotation.y+=vel;grp.rotation.x=Math.sin(Date.now()/2600)*.05;ren.render(scene,cam);requestAnimationFrame(spin);})();
+    addEventListener('resize',()=>{cam.aspect=wrap.clientWidth/wrap.clientHeight;cam.updateProjectionMatrix();ren.setSize(wrap.clientWidth,wrap.clientHeight);});
+    const names={'#b4643c':'Raw Terracotta','#7fa892':'Celadon','#2e4a68':'Indigo Night','#e59a2f':'Marigold','#22201d':'Matte Charcoal'};
+    $('#glazeRow').addEventListener('click',e=>{const g=e.target.closest('.glz');if(!g)return;
+      $$('#glazeRow .glz').forEach(x=>x.classList.remove('on'));g.classList.add('on');
+      mat.color.set(g.dataset.c);mat.roughness=+g.dataset.r;mat.metalness=+g.dataset.m;
+      $('#glzName').textContent='Glaze · '+names[g.dataset.c];});
+  }catch(err){wrap.style.display='none';$('#potFallback').style.display='grid';}
+})();
+})();
+</script>
+</body>
+</html>
