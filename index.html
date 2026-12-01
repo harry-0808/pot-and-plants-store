@@ -1030,6 +1030,29 @@ function renderProducts(){
     $('#pGrid').html('<p style="grid:1/-1;padding:2rem;text-align:center;color:var(--ink);">No products match</p>');
   }
 }
+
+function renderProducts(){
+  const list=PRODUCTS.filter(p=>(state.filter==='all'||p.cat===state.filter)&&(!state.query||p.n.toLowerCase().includes(state.query)||p.cl.toLowerCase().includes(state.query)));
+  $('#pGrid').html('');
+  list.forEach((p,i)=>{
+    const card=`<article class="p-card tilt" data-reveal style="--d:${(i%4)*0.07}s">
+      <div class="p-media"><img src="${WEB_IMGS[p.id]}" onerror="this.src='${WEB_IMGS[1]}'"></div>
+      <div class="p-body">
+        <div class="p-title">${p.n}</div>
+        <div class="p-price">${INR(p.p)}</div>
+        <div class="p-meta">Amazon Live Listing</div>
+        <div class="quick" style="display:grid;grid-template-columns:1fr auto;gap:6px">
+          <button data-amz="${p.id}">🛒 Buy on Amazon</button>
+          <button data-add="${p.id}">Add · ${INR(p.p)}</button>
+        </div>
+      </div>
+    </article>`;
+    $('#pGrid').append(card);
+  });
+  if(list.length===0){
+    $('#pGrid').html('<p style="grid:1/-1;padding:2rem;text-align:center;color:var(--ink);">No products match</p>');
+  }
+}
 function renderProducts(){
   const list=PRODUCTS.filter(p=>(state.filter==='all'||p.cat===state.filter)&&(!state.query||p.n.toLowerCase().includes(state.query)||p.cl.toLowerCase().includes(state.query)));
   $('#pGrid').html('');
