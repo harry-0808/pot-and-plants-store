@@ -1003,7 +1003,7 @@ $('#catGrid').innerHTML=CATS.map((c,i)=>`
    </div></article>`).join('');
 /* ---------- shop ---------- */
 const state={filter:'all',query:''};
-const FILTERS=[['all','All Listings']];
+const FILTERS=[["all","All Listings"]];
 $('#chips').innerHTML=FILTERS.map(f=>`<button class="chip${f[0]==='all'?' on':''}" data-f="${f[0]}">${f[1]}</button>`).join('');
 function syncChips(){$$('#chips .chip').forEach(c=>c.classList.toggle('on',c.dataset.f===state.filter));}
 function stars(r){const f=Math.round(r);return '★'.repeat(f)+'☆'.repeat(5-f);}
@@ -1011,7 +1011,7 @@ function renderProducts(){
   const list=PRODUCTS.filter(p=>(state.filter==='all'||p.cat===state.filter)&&(!state.query||p.n.toLowerCase().includes(state.query)||p.cl.toLowerCase().includes(state.query)));
   $('#pGrid').innerHTML=list.length?list.map((p,i)=>`
    <article class="p-card tilt" data-reveal style="--d:${(i%4)*0.07}s">
-     <div class="p-media"><img src='${webimg(p.id)}' onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,var(--mint),var(--sage))'" alt="${p.n}" loading="lazy">
+     <div class="p-media"><img src='${WEB_IMGS[p.id]}' onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,var(--mint),var(--sage))'" alt="${p.n}" loading="lazy">
        ${p.b?`<span class="badge ${p.bt}">${p.b}</span>`:''}
        <button class="heart" data-wish aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.7-9.4-9A5.4 5.4 0 0 1 12 6.6 5.4 5.4 0 0 1 21.4 11c-1.9 4.3-9.4 9-9.4 9Z"/></svg></button>
        <div class="quick" style="display:grid;grid-template-columns:1fr auto;gap:6px">
@@ -1219,7 +1219,7 @@ function renderProducts(){
   const list=PRODUCTS.filter(p=>(state.filter==='all'||p.cat===state.filter)&&(!state.query||p.n.toLowerCase().includes(state.query)||p.cl.toLowerCase().includes(state.query)));
   $('#pGrid').html(list.length?list.map((p,i)=>
     `<article class="p-card tilt" data-reveal style="--d:${(i%4)*0.07}s">
-      <div class="p-media"><img src="${webimg(p.id)}" onerror="this.src='${WEB_IMGS[1]}'"></div>
+      <div class="p-media"><img src="${WEB_IMGS[p.id]}" onerror="this.src='${WEB_IMGS[1]}'"></div>
       <div class="p-body">
         <div class="p-title">${p.n}</div>
         <div class="p-price">${INR(p.p)}</div>
