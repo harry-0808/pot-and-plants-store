@@ -1213,5 +1213,37 @@ window.addEventListener('DOMContentLoaded',function(){
   },1200);
 });
 </script>
+
+<script>
+function renderProducts(){
+  const list=PRODUCTS.filter(p=>(state.filter==='all'||p.cat===state.filter)&&(!state.query||p.n.toLowerCase().includes(state.query)||p.cl.toLowerCase().includes(state.query)));
+  $('#pGrid').html(list.length?list.map((p,i)=>
+    `<article class="p-card tilt" data-reveal style="--d:${(i%4)*0.07}s">
+      <div class="p-media"><img src="${webimg(p.id)}" onerror="this.src='${WEB_IMGS[1]}'"></div>
+      <div class="p-body">
+        <div class="p-title">${p.n}</div>
+        <div class="p-price">${INR(p.p)}</div>
+        <div class="p-meta">Amazon Live Listing</div>
+        <div class="quick" style="display:grid;grid-template-columns:1fr auto;gap:6px">
+          <button data-amz="${p.id}">🛒 Buy on Amazon</button>
+          <button data-add="${p.id}">Add · ${INR(p.p)}</button>
+        </div>
+      </div>
+    </article>`
+  ).join(''):'<p style="grid:1/-1;padding:2rem;text-align:center;color:var(--ink);">No products match</p>'}
+}
+document.addEventListener('click',e=>{
+  const add=e.target.closest('[data-add]');
+  if(add){
+    const p=PRODUCTS.find(x=>x.id==add.dataset.add);
+    cartAdd(p); return;
+  }
+  const buy=e.target.closest('[data-amz]');
+  if(buy){
+    const p=PRODUCTS.find(x=>x.id==buy.dataset.amz);
+    window.open(p.amz||'https://www.amazon.in/s?k=POT%20%26%20PLANTS%20'+encodeURIComponent(p.n)+'&tag=pandplants-21','_blank'); return;
+  }
+});
+</script>
 </body>
 </html>
