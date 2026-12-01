@@ -946,7 +946,7 @@ footer{background:var(--deep);color:var(--cream);padding:80px 0 0}
 <a class="wa-float" href="https://wa.me/919050607294?text=Hi%20POT%20%26%20PLANTS!%20I%20need%20help%20choosing%20a%20plant." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.3c1.9 1 4.1 1.6 6.4 1.6 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm6.4 16.9c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.4-1.5-5.6-4.9-5.8-5.1-.2-.2-1.4-1.8-1.4-3.5s.9-2.5 1.2-2.8c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6.3.7 1 2.4 1.1 2.6.1.2.2.4 0 .7-.1.2-.2.4-.4.6l-.6.7c-.2.2-.4.4-.2.8.2.3 1 1.6 2.1 2.6 1.4 1.3 2.6 1.7 3 1.9.4.2.6.1.8-.1.2-.2 1-1.1 1.2-1.5.3-.4.5-.3.9-.2.4.1 2.4 1.1 2.8 1.3.4.2.7.3.8.5.1.2.1 1-.3 1.8Z"/></svg></a>
 <button id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js">function amzClick(e){const amz=e.target.closest("[data-amz]");if(amz){const p=PRODUCTS.find(x=>x.id==amz.dataset.amz);window.open(p.amz||"https://www.amazon.in/s?k=POT%20%26%20PLANTS%20"+encodeURIComponent(p.n)+"&tag=pandplants-21","_blank");return;}}</script>
 <script>
 (function(){'use strict';
 const $=(s,c)=>(c||document).querySelector(s), $$=(s,c)=>[...(c||document).querySelectorAll(s)];
@@ -1008,6 +1008,29 @@ $('#chips').innerHTML=FILTERS.map(f=>`<button class="chip${f[0]==='all'?' on':''
 function syncChips(){$$('#chips .chip').forEach(c=>c.classList.toggle('on',c.dataset.f===state.filter));}
 function stars(r){const f=Math.round(r);return '★'.repeat(f)+'☆'.repeat(5-f);}
 function renderProducts(){
+function renderProducts(){
+  const list=PRODUCTS.filter(p=>(state.filter==='all'||p.cat===state.filter)&&(!state.query||p.n.toLowerCase().includes(state.query)||p.cl.toLowerCase().includes(state.query)));
+  $('#pGrid').html('');
+  list.forEach((p,i)=>{
+    const card=`<article class="p-card tilt" data-reveal style="--d:${(i%4)*0.07}s">
+      <div class="p-media"><img src="${WEB_IMGS[p.id]}" onerror="this.src='${WEB_IMGS[1]}'"></div>
+      <div class="p-body">
+        <div class="p-title">${p.n}</div>
+        <div class="p-price">${INR(p.p)}</div>
+        <div class="p-meta">Amazon Live Listing</div>
+        <div class="quick" style="display:grid;grid-template-columns:1fr auto;gap:6px">
+          <button data-amz="${p.id}">🛒 Buy on Amazon</button>
+          <button data-add="${p.id}">Add · ${INR(p.p)}</button>
+        </div>
+      </div>
+    </article>`;
+    $('#pGrid').append(card);
+  });
+  if(list.length===0){
+    $('#pGrid').html('<p style="grid:1/-1;padding:2rem;text-align:center;color:var(--ink);">No products match</p>');
+  }
+}
+
   const list=PRODUCTS.filter(p=>(state.filter==='all'||p.cat===state.filter)&&(!state.query||p.n.toLowerCase().includes(state.query)||p.cl.toLowerCase().includes(state.query)));
   $('#pGrid').innerHTML=list.length?list.map((p,i)=>`
    <article class="p-card tilt" data-reveal style="--d:${(i%4)*0.07}s">
@@ -1196,7 +1219,8 @@ function toast(msg){const t=document.createElement('div');t.className='toast';t.
       $('#glzName').textContent='Glaze · '+names[g.dataset.c];});
   }catch(err){wrap.style.display='none';$('#potFallback').style.display='grid';}
 })();
-})();
+})();document.addEventListener("click",e=>{const add=e.target.closest("[data-add]");if(add){const p=PRODUCTS.find(x=>x.id==add.dataset.add);cartAdd(p);return;}});
+
 </script>
 
 <script>
